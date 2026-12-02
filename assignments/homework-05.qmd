@@ -1,0 +1,17 @@
+---
+title: "Homework 5: Reshape and export data"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Convert between long and wide formats; use PROC TRANSPOSE and export procedures.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

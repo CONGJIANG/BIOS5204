@@ -1,0 +1,17 @@
+---
+title: "Homework 6: Data quality and cleaning"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Identify missingness, implausible values and duplicates; subset and sort records; document cleaning decisions.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

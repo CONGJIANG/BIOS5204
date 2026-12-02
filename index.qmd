@@ -1,0 +1,24 @@
+---
+title: "Statistical Computer Application"
+subtitle: "BIOS 5204 · Spring 2027"
+---
+
+**Cong Jiang, PhD | SUNY Downstate School of Public Health**
+
+Learn practical statistical programming, data management, analysis and communication using SAS and public health data.
+
+::: {.callout-note}
+## Course site under development
+The syllabus is a draft. Official dates, policies and assessment instructions will be confirmed through Brightspace.
+:::
+
+- [Course syllabus](syllabus.qmd)
+- [Weekly schedule](schedule.qmd)
+- [Lecture materials](lectures/index.qmd)
+- [Homework](assignments/index.qmd)
+- [NHANES final project](project/index.qmd)
+- [Software and resources](resources.qmd)
+
+**Format:** Online asynchronous · **Credits:** 3
+
+Brightspace is the official platform for submissions, grades and course announcements.

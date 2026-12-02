@@ -1,0 +1,27 @@
+---
+title: "Module 02: Import and inspect data"
+---
+
+## Learning objectives
+
+Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values.
+
+## Resources
+
+Chapter 2.
+
+## Assessment
+
+E2; HW2.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*

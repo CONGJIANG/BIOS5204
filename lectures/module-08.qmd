@@ -1,0 +1,27 @@
+---
+title: "Module 08: Basic statistical analysis"
+---
+
+## Learning objectives
+
+Apply selected tests, correlation and introductory regression; interpret estimates and uncertainty.
+
+## Resources
+
+Instructor notes; BIOS 5200 review.
+
+## Assessment
+
+E8; HW8.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*

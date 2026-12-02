@@ -1,0 +1,27 @@
+---
+title: "Module 10: NHANES: data and question"
+---
+
+## Learning objectives
+
+Identify survey components and documentation; import selected files; define a question and codebook.
+
+## Resources
+
+CDC NHANES documentation.
+
+## Assessment
+
+E10; milestone 1.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*

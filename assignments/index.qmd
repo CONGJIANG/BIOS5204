@@ -1,0 +1,14 @@
+---
+title: "Homework"
+---
+
+Eight assignments, each worth 6.25% of the course grade. Detailed prompts, rubrics and deadlines will be posted in Brightspace.
+
+- [Homework 1 — Introduction to SAS](homework-01.qmd)
+- [Homework 2 — Import and inspect data](homework-02.qmd)
+- [Homework 3 — Modify datasets](homework-03.qmd)
+- [Homework 4 — Combine datasets](homework-04.qmd)
+- [Homework 5 — Reshape and export data](homework-05.qmd)
+- [Homework 6 — Data quality and cleaning](homework-06.qmd)
+- [Homework 7 — Descriptive statistics and tables](homework-07.qmd)
+- [Homework 8 — Basic statistical analysis](homework-08.qmd)

@@ -1,0 +1,12 @@
+/.quarto/
+/docs/
+/.Rproj.user/
+.DS_Store
+*.log
+.env
+/private/
+
+.venv/
+__pycache__/
+
+**/*.quarto_ipynb

@@ -1,0 +1,17 @@
+---
+title: "Homework 7: Descriptive statistics and tables"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

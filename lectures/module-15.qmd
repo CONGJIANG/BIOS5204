@@ -1,0 +1,27 @@
+---
+title: "Module 15: Communicating findings"
+---
+
+## Learning objectives
+
+Explain findings to professional and lay audiences; discuss uncertainty and limitations; finalize data brief.
+
+## Resources
+
+Instructor readings.
+
+## Assessment
+
+E15; final project.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*

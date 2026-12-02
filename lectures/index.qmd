@@ -1,0 +1,21 @@
+---
+title: "Lecture materials"
+---
+
+These are module outlines; recordings, examples and exercises are forthcoming.
+
+- [01 — Introduction to SAS](module-01.qmd)
+- [02 — Import and inspect data](module-02.qmd)
+- [03 — Modify datasets](module-03.qmd)
+- [04 — Combine datasets](module-04.qmd)
+- [05 — Reshape and export data](module-05.qmd)
+- [06 — Data quality and cleaning](module-06.qmd)
+- [07 — Descriptive statistics and tables](module-07.qmd)
+- [08 — Basic statistical analysis](module-08.qmd)
+- [09 — Debugging and reproducibility](module-09.qmd)
+- [10 — NHANES: data and question](module-10.qmd)
+- [11 — NHANES: analytic dataset](module-11.qmd)
+- [12 — NHANES: statistical analysis](module-12.qmd)
+- [13 — Reporting and ODS](module-13.qmd)
+- [14 — Data visualization](module-14.qmd)
+- [15 — Communicating findings](module-15.qmd)

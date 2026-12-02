@@ -1,0 +1,17 @@
+---
+title: "Homework 1: Introduction to SAS"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Set up SAS Studio; understand DATA and PROC steps; run a program and inspect its log.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

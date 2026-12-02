@@ -1,0 +1,17 @@
+---
+title: "Homework 8: Basic statistical analysis"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Apply selected tests, correlation and introductory regression; interpret estimates and uncertainty.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

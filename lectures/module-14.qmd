@@ -1,0 +1,27 @@
+---
+title: "Module 14: Data visualization"
+---
+
+## Learning objectives
+
+Create and refine bar charts, histograms, box plots and scatterplots using PROC SGPLOT.
+
+## Resources
+
+Chapter 8.
+
+## Assessment
+
+E14; milestone 4.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*

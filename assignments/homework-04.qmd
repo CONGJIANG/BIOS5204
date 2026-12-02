@@ -1,0 +1,17 @@
+---
+title: "Homework 4: Combine datasets"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Append and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

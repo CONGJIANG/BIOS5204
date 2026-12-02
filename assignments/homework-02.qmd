@@ -1,0 +1,17 @@
+---
+title: "Homework 2: Import and inspect data"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

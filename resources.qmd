@@ -1,0 +1,13 @@
+---
+title: "Resources"
+---
+
+## Software and data
+
+- [SAS OnDemand for Academics](https://www.sas.com/en_us/software/on-demand-for-academics.html)
+- [NHANES](https://www.cdc.gov/nchs/nhanes/about/)
+- [SUNY online learning support](https://online.suny.edu/help/)
+
+## Textbook
+
+Delwiche and Slaughter (2019). *The Little SAS Book: A Primer*, sixth edition. Requirement pending confirmation.

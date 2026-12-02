@@ -1,0 +1,27 @@
+---
+title: "Module 09: Debugging and reproducibility"
+---
+
+## Learning objectives
+
+Interpret errors and warnings; validate outputs; organize scripts and document analysis decisions.
+
+## Resources
+
+Chapter 11.
+
+## Assessment
+
+E9; project preparation.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*

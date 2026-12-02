@@ -1,0 +1,27 @@
+---
+title: "Module 11: NHANES: analytic dataset"
+---
+
+## Learning objectives
+
+Merge component files; define eligibility; recode variables; document exclusions and missingness.
+
+## Resources
+
+CDC NHANES documentation.
+
+## Assessment
+
+E11; milestone 2.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*

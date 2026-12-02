@@ -1,0 +1,17 @@
+---
+title: "Homework 3: Modify datasets"
+---
+
+**Weight:** 6.25% · **Due:** TBD
+
+## Skills assessed
+
+Create and recode variables; apply arithmetic, character and date functions; use conditional logic.
+
+## Instructions
+
+*Assignment questions, dataset and rubric to be developed.*
+
+## Submission
+
+Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

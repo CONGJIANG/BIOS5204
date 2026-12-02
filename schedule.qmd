@@ -1,0 +1,23 @@
+---
+title: "Course schedule"
+---
+
+Dates are TBD pending the official academic calendar. Each module includes one engagement activity.
+
+| Module | Topic | Assessment |
+|---|---|---|
+| 01 | [Introduction to SAS](lectures/module-01.qmd) | E1; HW1. |
+| 02 | [Import and inspect data](lectures/module-02.qmd) | E2; HW2. |
+| 03 | [Modify datasets](lectures/module-03.qmd) | E3; HW3. |
+| 04 | [Combine datasets](lectures/module-04.qmd) | E4; HW4. |
+| 05 | [Reshape and export data](lectures/module-05.qmd) | E5; HW5. |
+| 06 | [Data quality and cleaning](lectures/module-06.qmd) | E6; HW6. |
+| 07 | [Descriptive statistics and tables](lectures/module-07.qmd) | E7; HW7. |
+| 08 | [Basic statistical analysis](lectures/module-08.qmd) | E8; HW8. |
+| 09 | [Debugging and reproducibility](lectures/module-09.qmd) | E9; project preparation. |
+| 10 | [NHANES: data and question](lectures/module-10.qmd) | E10; milestone 1. |
+| 11 | [NHANES: analytic dataset](lectures/module-11.qmd) | E11; milestone 2. |
+| 12 | [NHANES: statistical analysis](lectures/module-12.qmd) | E12; milestone 3. |
+| 13 | [Reporting and ODS](lectures/module-13.qmd) | E13. |
+| 14 | [Data visualization](lectures/module-14.qmd) | E14; milestone 4. |
+| 15 | [Communicating findings](lectures/module-15.qmd) | E15; final project. |

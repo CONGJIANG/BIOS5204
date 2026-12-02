@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - output/BIOS5204_Syllabus_2027.pdf
+    - output/BIOS5204_Syllabus_2027.docx
+  render:
+    - "*.qmd"
+    - "lectures/*.qmd"
+    - "assignments/*.qmd"
+    - "project/*.qmd"
+website:
+  title: "BIOS 5204"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: schedule.qmd
+        text: Schedule
+      - href: lectures/index.qmd
+        text: Lectures
+      - href: assignments/index.qmd
+        text: Homework
+      - href: project/index.qmd
+        text: Final Project
+      - href: resources.qmd
+        text: Resources
+  page-footer:
+    left: "Cong Jiang · SUNY Downstate"
+    right: "Spring 2027"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-copy: true
+execute:
+  enabled: false

@@ -1,0 +1,27 @@
+---
+title: "Module 07: Descriptive statistics and tables"
+---
+
+## Learning objectives
+
+Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables.
+
+## Resources
+
+Chapter 9; instructor notes.
+
+## Assessment
+
+E7; HW7.
+
+## Lecture notes
+
+*To be developed.*
+
+## SAS demonstration
+
+*Code examples to be added.*
+
+## Practice
+
+*Guided exercises to be added. Submit graded work through Brightspace.*
