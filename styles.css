@@ -8,3 +8,17 @@ h2 { border-bottom: 1px solid #dce3eb; padding-bottom: .35rem; }
 body { line-height: 1.65; }
 .table { font-size: .93rem; }
 .table thead { background: #edf2f8; }
+
+/* Assessment timeline */
+.assessment-timeline { border: 1px solid #b8b8b8; border-radius: 12px; padding: 1rem; margin: 1rem 0; }
+.timeline-legend p, .timeline-row p { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; margin: 0 0 .45rem; }
+.timeline-legend { margin-bottom: .9rem; }
+.timeline-row .tl-module { width: 3rem; font-variant-numeric: tabular-nums; }
+.tl-quiz, .tl-hw, .tl-ms, .tl-final { display: inline-block; border-radius: 6px; padding: .25rem .65rem; color: white !important; text-decoration: none; text-align: center; font-size: .9rem; }
+.tl-quiz { background: #666; min-width: 3rem; }
+.tl-hw { background: #426d92; min-width: 5rem; }
+.tl-ms { background: #38786c; min-width: 7rem; }
+.tl-final { background: #80643b; min-width: 8rem; }
+.timeline-row a:hover { text-decoration: underline; }
+.timeline-break { border-block: 1px solid #aaa; padding: .4rem 0; margin: .6rem 0; font-size: .9rem; }
+.timeline-break p { margin: 0; }

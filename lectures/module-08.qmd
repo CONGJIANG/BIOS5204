@@ -1,18 +1,22 @@
 ---
-title: "Module 08: Writing Functions and Debugging"
+title: "Module 08: Reshaping and Exporting Data"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Write simple functions; use conditionals and basic iteration; diagnose errors and warnings; test outputs.
+Convert between long and wide formats using a simple repeated-measures example; export a cleaned dataset.
+
+## Optional enrichment (not assessed)
+
+Complex longitudinal data transformations.
 
 ## Resources
 
-R4DS: Functions; Iteration; instructor notes. See [course resources](../resources.qmd).
+R4DS: Data tidying. See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 8.
+Quiz 8; HW6.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 8.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

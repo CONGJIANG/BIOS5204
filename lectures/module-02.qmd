@@ -2,9 +2,13 @@
 title: "Module 02: R Programming Fundamentals"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Use vectors, data types, lists, data frames, indexing, logical operators and function calls.
+Use vectors, common data types, indexing, logical conditions and function calls; check simple results.
+
+## Optional enrichment (not assessed)
+
+Write a simple custom function; basic loops and lists.
 
 ## Resources
 
@@ -24,4 +28,4 @@ Quiz 2; HW1.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

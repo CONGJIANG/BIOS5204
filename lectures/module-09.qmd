@@ -1,18 +1,22 @@
 ---
-title: "Module 09: Exploratory Data Analysis and Visualization"
+title: "Module 09: Descriptive Statistics"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Explore distributions and relationships; create basic histograms, bar charts, boxplots and scatterplots with ggplot2; label and save figures.
+Calculate means, standard deviations, frequencies and proportions; create grouped summaries and a basic Table 1.
+
+## Optional enrichment (not assessed)
+
+gtsummary customization.
 
 ## Resources
 
-R4DS: Data visualization; Exploratory data analysis. See [course resources](../resources.qmd).
+R4DS: Data transformation; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 9; Project preparation.
+Quiz 9; Milestone 2.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 9; Project preparation.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

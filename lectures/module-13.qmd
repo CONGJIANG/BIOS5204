@@ -1,18 +1,22 @@
 ---
-title: "Module 13: Applied Public Health Data Analysis"
+title: "Module 13: Applied Data Management"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Review analytic populations, weights, strata and clusters; check survey-weighted results using survey; distinguish sample descriptions from population estimates.
+Apply previously learned import, cleaning and joining skills to the project; validate the analytic dataset and codebook.
+
+## Optional enrichment (not assessed)
+
+Additional component files.
 
 ## Resources
 
-CDC NHANES tutorials; instructor notes. See [course resources](../resources.qmd).
+CDC NHANES documentation; project instructions. See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 13.
+Quiz 13; Milestone 3.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 13.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

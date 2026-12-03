@@ -1,18 +1,22 @@
 ---
-title: "Module 07: Combining and Reshaping Data"
+title: "Module 07: Combining Datasets"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Check keys and join cardinality; bind and join datasets; reshape long and wide data; export results.
+Identify unique IDs; join and bind datasets; check row counts and unmatched records.
+
+## Optional enrichment (not assessed)
+
+Complex join relationships.
 
 ## Resources
 
-R4DS: Joins; Data tidying. See [course resources](../resources.qmd).
+R4DS: Joins. See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 7; HW6.
+Quiz 7; HW5.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 7; HW6.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

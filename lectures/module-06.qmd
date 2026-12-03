@@ -1,18 +1,22 @@
 ---
-title: "Module 06: Working with Text, Factors, and Dates"
+title: "Module 06: Working with Different Data Types"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Clean strings, recode factors, set reference levels and parse dates using stringr, forcats and lubridate.
+Clean simple text values; convert categorical variables to factors; parse dates and calculate time differences.
+
+## Optional enrichment (not assessed)
+
+Regular expressions and advanced date handling.
 
 ## Resources
 
-R4DS: Strings, Factors, Dates and times. See [course resources](../resources.qmd).
+R4DS: Strings, Factors, Dates and times (selected sections). See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 6; HW5.
+Quiz 6; HW4.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 6; HW5.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

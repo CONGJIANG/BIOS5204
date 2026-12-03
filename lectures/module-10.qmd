@@ -1,18 +1,22 @@
 ---
-title: "Module 10: Descriptive Statistics and Summary Tables"
+title: "Module 10: Data Visualization"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Summarize continuous and categorical variables; create grouped summaries and Table 1 using gtsummary; define a project question and preliminary codebook.
+Choose and create basic histograms, boxplots, scatterplots and bar charts; label and save figures.
+
+## Optional enrichment (not assessed)
+
+Advanced themes, scales and faceting.
 
 ## Resources
 
-R4DS: Data transformation; gtsummary documentation; CDC NHANES. See [course resources](../resources.qmd).
+R4DS: Data visualization (selected sections). See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 10; HW7; Milestone 1.
+Quiz 10; HW7.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 10; HW7; Milestone 1.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

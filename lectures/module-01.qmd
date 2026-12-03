@@ -2,13 +2,17 @@
 title: "Module 01: Introduction to R and RStudio"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Install R and RStudio; run and save scripts; use objects, packages and help; preview a complete analysis.
+Run and save an R script; create objects; load a package and use help.
+
+## Optional enrichment (not assessed)
+
+Git and GitHub; alternative editors.
 
 ## Resources
 
-R4DS: Workflow: basics. See [course resources](../resources.qmd).
+R4DS: Workflow basics. See [course resources](../resources.qmd).
 
 ## Assessment
 
@@ -24,4 +28,4 @@ Quiz 1.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

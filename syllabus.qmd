@@ -40,7 +40,7 @@ BIOS 5200: Principles of Biostatistics; EPID 5200: Principles of Epidemiology. P
 
 This course is delivered entirely online in an asynchronous format. Students may complete learning activities at their own pace, provided that all posted deadlines are met.
 
-Each module includes recorded instruction, readings, guided R demonstrations, hands-on practice, and a short graded quiz. Course materials and submission links will be provided through Brightspace. No required live class meetings are planned. Students are responsible for keeping up with the course schedule and meeting all deadlines.
+Each module includes recorded instruction, readings, guided R demonstrations, hands-on practice, and a short graded quiz. Course materials and submission links will be provided through Brightspace. Only core materials are assessed; optional enrichment is not required. Debugging and result verification are practiced throughout the course. No required live class meetings are planned. Students are responsible for keeping up with the course schedule and meeting all deadlines.
 
 ## Competencies and learning objectives
 
@@ -60,8 +60,8 @@ and the
 | Competency                                                                                                 | Learning objectives                                                                                                                                                       | Assessment                                                                |
 |------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
 | C3: Construct and manage datasets for cross-sectional and longitudinal studies using statistical software. | Import, inspect, recode, subset, merge, reshape and export data; document variable definitions and data provenance.                                                       | Homework 1–6; quizzes; project milestones 1–2.                  |
-| C4: Analyze continuous and categorical data using advanced statistical methods.                            | Identify data quality issues; calculate descriptive statistics; perform and interpret basic tests and regression; debug R programs; apply introductory survey analysis. | Homework 4–8; quizzes; project milestones 2–3 and final report. |
-| C5: Create data displays to communicate biostatistical analysis findings to diverse stakeholders.          | Create clear tables and figures; export tables and figures using R; communicate findings, uncertainty and limitations to public health and lay audiences.                         | Homework 7–8; quizzes; project milestone 4 and final report.                  |
+| C4: Analyze continuous and categorical data using advanced statistical methods.                            | Identify data quality issues; calculate descriptive statistics; perform and interpret basic tests and regression; debug R programs; apply a provided introductory survey-analysis template where appropriate. | Homework 4–8; quizzes; project milestones 2–3 and final report. |
+| C5: Create data displays to communicate biostatistical analysis findings to diverse stakeholders.          | Create clear tables and figures; export tables and figures using R; communicate findings, uncertainty and limitations to public health and lay audiences.                         | Homework 7–8; quizzes; project milestone 3 and final report.                  |
 
 ## Materials and technology
 
@@ -83,7 +83,7 @@ SUNY online learning support: https://online.suny.edu/help/.
 |---|---:|---|
 | Homework | 50% | 8 assignments, 6.25% each |
 | Weekly quizzes | 15% | 15 quizzes, 1% each |
-| Final project | 35% | 4 milestones (20%) and final submission (15%) |
+| Final project | 35% | 3 milestones (15%) and final submission (20%) |
 | **Total** | **100%** | |
 
 There are no separately scheduled midterm or final examinations.
@@ -102,7 +102,7 @@ All quizzes must be completed independently through Brightspace by the posted de
 
 ### Final project (35%)
 
-Students will independently develop a CDC-style public health data brief using a designated NHANES cycle and instructor-approved topic. Four staged submissions provide opportunities for feedback before the final report. See the project requirements below.
+Students will independently develop a CDC-style public health data brief using a designated NHANES cycle and instructor-approved topic. Three staged submissions provide opportunities for feedback before the final report. See the project requirements below. The project is introduced in Module 03, with progressive preparation before the first milestone.
 
 ### Grading scale
 Letter grades will be assigned according to this table:
@@ -125,13 +125,12 @@ Approximately 135 hours across the semester: 37.5 hours of instructional activit
 
 NHANES is the proposed primary dataset because it supports realistic data integration, variable coding, descriptive analysis and public health communication. The instructor will provide an introductory survey-analysis template and designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved question, define the analytic population, and justify their methods.
 
-| Milestone                                                             | Due module | Weight |
-|-----------------------------------------------------------------------|------------|--------|
-| 1\. Research question, data sources, preliminary codebook             | 10         | 5%     |
-| 2\. Merged and cleaned analytic dataset, exclusions, updated codebook | 11         | 5%     |
-| 3\. Statistical analysis, preliminary tables, interpretation          | 12         | 5%     |
-| 4\. Figures and draft findings, limitations                           | 14         | 5%     |
-| Final data brief and reproducibility package                          | 15         | 15%    |
+| Milestone | Due module | Weight |
+|---|---:|---:|
+| 1. Research proposal: question, population, sources and variables | 05 | 5% |
+| 2. Cleaned analytic dataset, exclusions and updated codebook | 09 | 5% |
+| 3. Preliminary analysis, tables, figures and interpretation | 13 | 5% |
+| Final data brief and reproducibility package | 15 | 20% |
 
 ### Required final deliverables
 
@@ -139,19 +138,19 @@ A 3–5 page PDF data brief including background, research question, methods, re
 
 ### Survey analysis and interpretation
 
-Students will learn how sampling weights, strata and primary sampling units affect NHANES estimates and uncertainty. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
+Students will use an instructor-provided template (available by Module 12) for survey-weighted analysis where appropriate; detailed survey sampling theory is not required. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
 
-### Final submission rubric (15 course points)
+### Final submission rubric (20 course points)
 
-| Criterion                                 | Points |
-|-------------------------------------------|--------|
-| Research question and appropriate methods | 3      |
-| Data management and reproducible R code | 4      |
-| Statistical accuracy and interpretation   | 4      |
-| Tables, figures and communication         | 3      |
-| Limitations and documentation             | 1      |
+| Criterion | Points |
+|---|---:|
+| Research question and appropriate methods | 4 |
+| Data management and reproducible R code | 5 |
+| Statistical accuracy and interpretation | 5 |
+| Tables, figures and communication | 4 |
+| Limitations and documentation | 2 |
 
-Milestone-specific rubrics will be posted in Brightspace.
+The project is introduced in Module 03. Module 14 is reserved for feedback and revision; exact deadlines and milestone-specific rubrics will be posted in Brightspace.
 
 ## Course policies and expectations
 
@@ -237,7 +236,7 @@ The instructor may adjust the schedule or course materials when necessary and wi
 
 ## Tentative course schedule | Modules 1–8
 
-The course is organized into 15 instructional modules, with a spring recess from March 15 to March 21, 2027. Each module includes one graded quiz.
+The course is organized into 15 instructional modules, with a spring recess from March 15 to March 21, 2027. Each module includes one graded quiz. Modules 1–12 introduce core skills; Modules 13–15 focus on applying them.
 
 For module dates, lecture materials, and assessment information, please refer to the [Course schedule](https://congjiang.github.io/BIOS5204/schedule.html). Specific release dates and submission deadlines will be posted in Brightspace.
 
@@ -245,94 +244,94 @@ The course schedule is subject to change. Any changes will be communicated throu
 
 ### 01 Introduction to R and RStudio
 
-Install R and RStudio; run and save scripts; use objects, packages and help; preview a complete analysis.
+Run and save an R script; create objects; load a package and use help.
 
-Resources: R4DS: Workflow: basics. \| Assessment: Quiz 1.
+Resources: R4DS: Workflow basics. \| Assessment: Quiz 1.
 
 ### 02 R Programming Fundamentals
 
-Use vectors, data types, lists, data frames, indexing, logical operators and function calls.
+Use vectors, common data types, indexing, logical conditions and function calls; check simple results.
 
 Resources: Hands-On Programming with R; instructor notes. \| Assessment: Quiz 2; HW1.
 
-### 03 Project Workflow and Data Import
+### 03 Data Import and Project Workflow
 
-Organize an R project; use relative paths; import CSV, Excel and NHANES XPT files; inspect variable types and metadata.
+Organize a project with relative paths; import CSV and Excel files; inspect dimensions and variable types.
 
-Resources: R4DS: Data import; Workflow: scripts and projects. \| Assessment: Quiz 3; HW2.
+Resources: R4DS: Data import; Workflow scripts and projects. \| Assessment: Quiz 3; HW2.
 
-### 04 Data Transformation with dplyr
+### 04 Data Transformation
 
-Select, filter, arrange and mutate records; use pipes, grouped summaries and conditional recoding.
+Select, filter, arrange and mutate records using dplyr and the pipe.
 
 Resources: R4DS: Data transformation. \| Assessment: Quiz 4; HW3.
 
-### 05 Data Cleaning and Validation
+### 05 Data Cleaning
 
-Identify missing and implausible values, duplicates and inconsistent coding; validate and document cleaning decisions.
+Identify missing values and duplicate records; recode values and check plausible ranges; document cleaning decisions.
 
-Resources: R4DS: Missing values; instructor notes. \| Assessment: Quiz 5; HW4.
+Resources: R4DS: Missing values; instructor notes. \| Assessment: Quiz 5; Milestone 1.
 
-### 06 Working with Text, Factors, and Dates
+### 06 Working with Different Data Types
 
-Clean strings, recode factors, set reference levels and parse dates using stringr, forcats and lubridate.
+Clean simple text values; convert categorical variables to factors; parse dates and calculate time differences.
 
-Resources: R4DS: Strings, Factors, Dates and times. \| Assessment: Quiz 6; HW5.
+Resources: R4DS: Strings, Factors, Dates and times (selected sections). \| Assessment: Quiz 6; HW4.
 
-### 07 Combining and Reshaping Data
+### 07 Combining Datasets
 
-Check keys and join cardinality; bind and join datasets; reshape long and wide data; export results.
+Identify unique IDs; join and bind datasets; check row counts and unmatched records.
 
-Resources: R4DS: Joins; Data tidying. \| Assessment: Quiz 7; HW6.
+Resources: R4DS: Joins. \| Assessment: Quiz 7; HW5.
 
-### 08 Writing Functions and Debugging
+### 08 Reshaping and Exporting Data
 
-Write simple functions; use conditionals and basic iteration; diagnose errors and warnings; test outputs.
+Convert between long and wide formats using a simple repeated-measures example; export a cleaned dataset.
 
-Resources: R4DS: Functions; Iteration; instructor notes. \| Assessment: Quiz 8.
+Resources: R4DS: Data tidying. \| Assessment: Quiz 8; HW6.
 
 ## Tentative course schedule | Modules 9–15
 
-### 09 Exploratory Data Analysis and Visualization
+### 09 Descriptive Statistics
 
-Explore distributions and relationships; create basic histograms, bar charts, boxplots and scatterplots with ggplot2; label and save figures.
+Calculate means, standard deviations, frequencies and proportions; create grouped summaries and a basic Table 1.
 
-Resources: R4DS: Data visualization; Exploratory data analysis. \| Assessment: Quiz 9; Project preparation.
+Resources: R4DS: Data transformation; instructor notes. \| Assessment: Quiz 9; Milestone 2.
 
-### 10 Descriptive Statistics and Summary Tables
+### 10 Data Visualization
 
-Summarize continuous and categorical variables; create grouped summaries and Table 1 using gtsummary; define a project question and preliminary codebook.
+Choose and create basic histograms, boxplots, scatterplots and bar charts; label and save figures.
 
-Resources: R4DS: Data transformation; gtsummary documentation; CDC NHANES. \| Assessment: Quiz 10; HW7; Milestone 1.
+Resources: R4DS: Data visualization (selected sections). \| Assessment: Quiz 10; HW7.
 
-### 11 Statistical Inference in R
+### 11 Basic Statistical Analysis
 
-Apply selected confidence intervals, t-tests, chi-square tests and correlation; interpret uncertainty; prepare and validate the project analytic dataset.
+Run selected t-tests and chi-square tests; obtain confidence intervals and interpret results; calculate correlation.
 
-Resources: BIOS 5200 review; instructor notes. \| Assessment: Quiz 11; Milestone 2.
+Resources: BIOS 5200 review; instructor notes. \| Assessment: Quiz 11.
 
-### 12 Working with Regression Models
+### 12 Regression Analysis
 
-Fit and interpret lm and glm models; extract estimates and confidence intervals with broom; introduce NHANES survey design and use a provided weighted-analysis template for the project.
+Fit and interpret a linear regression model; extract estimates and confidence intervals; use a guided logistic regression example.
 
-Resources: BIOS 5200 review; broom documentation; CDC NHANES tutorials. \| Assessment: Quiz 12; HW8; Milestone 3.
+Resources: BIOS 5200 review; instructor notes. \| Assessment: Quiz 12; HW8.
 
-### 13 Applied Public Health Data Analysis
+### 13 Applied Data Management
 
-Review analytic populations, weights, strata and clusters; check survey-weighted results using survey; distinguish sample descriptions from population estimates.
+Apply previously learned import, cleaning and joining skills to the project; validate the analytic dataset and codebook.
 
-Resources: CDC NHANES tutorials; instructor notes. \| Assessment: Quiz 13.
+Resources: CDC NHANES documentation; project instructions. \| Assessment: Quiz 13; Milestone 3.
 
-### 14 Reproducibility and Reporting
+### 14 Applied Statistical Analysis
 
-Run scripts from a clean session; organize tables and figures; use an optional basic Quarto template; communicate findings and limitations.
+Apply familiar summaries, figures and statistical methods to the project; use the provided survey-analysis template where appropriate; interpret findings.
 
-Resources: R4DS: Quarto; instructor notes. \| Assessment: Quiz 14; Milestone 4.
+Resources: CDC NHANES tutorials; instructor template. \| Assessment: Quiz 14.
 
-### 15 Final Project Integration
+### 15 Reporting and Communication
 
-Validate the complete workflow; interpret findings and uncertainty; finalize the public health data brief and reproducibility package.
+Rerun the analysis from a clean session; check tables and figures; explain findings and limitations; finalize the data brief.
 
-Resources: Instructor notes; project rubric. \| Assessment: Quiz 15; Final project.
+Resources: Project rubric; instructor notes. \| Assessment: Quiz 15; Final project.
 
 Additional datasets, examples, videos and readings will be posted in Brightspace.

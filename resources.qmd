@@ -14,10 +14,12 @@ title: "Resources"
 - [R for Data Science (2e)](https://r4ds.hadley.nz/) — primary reference.
 - [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) — programming fundamentals.
 
+- [Harvard ID529](https://id529.github.io/) — supplementary course reference; selected materials only.
+
 ## Package documentation
 
 - [tidyverse](https://www.tidyverse.org/), [here](https://here.r-lib.org/), [haven](https://haven.tidyverse.org/)
 - [broom](https://broom.tidymodels.org/), [gtsummary](https://www.danieldsjoberg.com/gtsummary/), [survey](https://cran.r-project.org/package=survey)
 - [Quarto](https://quarto.org/) — optional reporting tool.
 
-Install packages as introduced in the modules. Git and GitHub are optional enrichment, not prerequisites.
+Install only packages required by the core exercises as introduced. Other packages and advanced documentation are optional. Git and GitHub are optional enrichment, not prerequisites.

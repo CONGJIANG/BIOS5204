@@ -1,14 +1,18 @@
 ---
-title: "Module 15: Final Project Integration"
+title: "Module 15: Reporting and Communication"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Validate the complete workflow; interpret findings and uncertainty; finalize the public health data brief and reproducibility package.
+Rerun the analysis from a clean session; check tables and figures; explain findings and limitations; finalize the data brief.
+
+## Optional enrichment (not assessed)
+
+Quarto reporting template.
 
 ## Resources
 
-Instructor notes; project rubric. See [course resources](../resources.qmd).
+Project rubric; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
@@ -24,4 +28,4 @@ Quiz 15; Final project.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

@@ -37,6 +37,6 @@ make watch
 
 The manual GitHub Pages workflow now regenerates the documents before rendering the site. It does not publish automatically on save. Keep the repository private until approved. Course schedule and project summaries still require separate edits when their content changes. The output filenames remain fixed for Spring 2027. Quarto rendering and GitHub deployment require testing on the target environment.
 
-## R-only curriculum revision
+## R-only curriculum revision (streamlined)
 
-The 15-module outline uses RStudio, base R and tidyverse, with one visualization module and optional introductory Quarto reporting. ID529 is a curriculum reference; no lecture materials were copied. Homework is scheduled in modules 2, 3, 4, 5, 6, 7, 10 and 12. Project milestones remain in modules 10, 11, 12 and 14; the survey template must be available in module 12. Confirm R-only curriculum approval, dates and NHANES cycle before release. Generated website files are not included in this source revision; run `make all` before publishing.
+Modules 1–12 cover core skills; Modules 13–15 focus on the applied project. Optional enrichment is not assessed. RStudio is supported, Quarto is optional, and debugging is practiced throughout. Homework is scheduled in modules 2, 3, 4, 6, 7, 8, 10 and 12. Project milestones are in modules 5, 9 and 13; final submission in module 15. Introduce the project in module 3 and provide the survey template by module 12. ID529 is a reference; no teaching materials were copied. Confirm dates, R-only approval and NHANES cycle before release. Run `make all` to regenerate the website. This source archive excludes Git metadata, local environments and stale generated HTML.

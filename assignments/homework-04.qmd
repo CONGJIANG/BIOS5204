@@ -1,12 +1,12 @@
 ---
-title: "Homework 4: Data Cleaning and Validation"
+title: "Homework 4: Data Cleaning and Data Types"
 ---
 
-**Weight:** 6.25% · **Due:** Module 05 (exact deadline in Brightspace)
+**Weight:** 6.25% · **Due:** Module 06 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Identify missing and implausible values, duplicates and inconsistent coding; validate and document cleaning decisions.
+Identify missing values and duplicates; recode variables, convert factors and dates, and validate cleaning decisions.
 
 ## Instructions
 

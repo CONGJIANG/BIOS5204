@@ -1,10 +1,14 @@
 ---
-title: "Module 11: Statistical Inference in R"
+title: "Module 11: Basic Statistical Analysis"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Apply selected confidence intervals, t-tests, chi-square tests and correlation; interpret uncertainty; prepare and validate the project analytic dataset.
+Run selected t-tests and chi-square tests; obtain confidence intervals and interpret results; calculate correlation.
+
+## Optional enrichment (not assessed)
+
+Additional tests and methods.
 
 ## Resources
 
@@ -12,7 +16,7 @@ BIOS 5200 review; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 11; Milestone 2.
+Quiz 11.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 11; Milestone 2.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

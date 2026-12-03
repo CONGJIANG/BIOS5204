@@ -5,13 +5,12 @@ title: "Final project: Public health data brief"
 
 NHANES is the proposed primary dataset because it supports realistic data integration, variable coding, descriptive analysis and public health communication. The instructor will designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved question, define the analytic population, and justify their methods.
 
-| Milestone                                                             | Due module | Weight |
-|-----------------------------------------------------------------------|------------|--------|
-| 1\. Research question, data sources, preliminary codebook             | 10         | 5%     |
-| 2\. Merged and cleaned analytic dataset, exclusions, updated codebook | 11         | 5%     |
-| 3\. Statistical analysis, preliminary tables, interpretation          | 12         | 5%     |
-| 4\. Figures and draft findings, limitations                           | 14         | 5%     |
-| Final data brief and reproducibility package                          | 15         | 15%    |
+| Milestone | Due module | Weight |
+|---|---:|---:|
+| 1. Research proposal: question, population, sources and variables | 05 | 5% |
+| 2. Cleaned analytic dataset, exclusions and updated codebook | 09 | 5% |
+| 3. Preliminary analysis, tables, figures and interpretation | 13 | 5% |
+| Final data brief and reproducibility package | 15 | 20% |
 
 ### Required final deliverables
 
@@ -19,19 +18,19 @@ A 3–5 page PDF data brief including background, research question, methods, re
 
 ### Survey analysis and interpretation
 
-An introductory survey-analysis template will be provided in Module 12, followed by additional practice in Module 13. Students will learn how sampling weights, strata and primary sampling units affect NHANES estimates and uncertainty. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
+An instructor-provided survey-analysis template will be available by Module 12 and applied before Milestone 3 in Module 13. Detailed survey sampling theory is not required. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
 
-### Proposed final submission rubric (15 course points)
+### Proposed final submission rubric (20 course points)
 
-| Criterion                                 | Points |
-|-------------------------------------------|--------|
-| Research question and appropriate methods | 3      |
-| Data management and reproducible R code | 4      |
-| Statistical accuracy and interpretation   | 4      |
-| Tables, figures and communication         | 3      |
-| Limitations and documentation             | 1      |
+| Criterion | Points |
+|---|---:|
+| Research question and appropriate methods | 4 |
+| Data management and reproducible R code | 5 |
+| Statistical accuracy and interpretation | 5 |
+| Tables, figures and communication | 4 |
+| Limitations and documentation | 2 |
 
-Milestone-specific rubrics will be posted in Brightspace.
+The project is introduced in Module 03. Module 14 is reserved for feedback and revision; exact deadlines and milestone-specific rubrics will be posted in Brightspace.
 
 
 See the [course syllabus](../syllabus.qmd) for policies and grading.

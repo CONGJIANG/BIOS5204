@@ -1,12 +1,12 @@
 ---
-title: "Homework 5: Working with Text, Factors, and Dates"
+title: "Homework 5: Combining Datasets"
 ---
 
-**Weight:** 6.25% · **Due:** Module 06 (exact deadline in Brightspace)
+**Weight:** 6.25% · **Due:** Module 07 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Clean strings, recode factors, set reference levels and parse dates using stringr, forcats and lubridate.
+Identify unique IDs; join and bind datasets; check row counts and unmatched records.
 
 ## Instructions
 

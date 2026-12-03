@@ -1,10 +1,14 @@
 ---
-title: "Module 05: Data Cleaning and Validation"
+title: "Module 05: Data Cleaning"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Identify missing and implausible values, duplicates and inconsistent coding; validate and document cleaning decisions.
+Identify missing values and duplicate records; recode values and check plausible ranges; document cleaning decisions.
+
+## Optional enrichment (not assessed)
+
+More complex validation rules.
 
 ## Resources
 
@@ -12,7 +16,7 @@ R4DS: Missing values; instructor notes. See [course resources](../resources.qmd)
 
 ## Assessment
 
-Quiz 5; HW4.
+Quiz 5; Milestone 1.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 5; HW4.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

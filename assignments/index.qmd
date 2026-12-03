@@ -2,13 +2,13 @@
 title: "Homework"
 ---
 
-Eight assignments, each worth 6.25% of the course grade. Detailed prompts, rubrics and deadlines will be posted in Brightspace.
+Eight assignments, each worth 6.25% of the course grade. Only core materials are assessed. Detailed prompts, rubrics and deadlines will be posted in Brightspace.
 
 - [Homework 1 — R Programming Fundamentals](homework-01.qmd) (Module 02)
-- [Homework 2 — Project Workflow and Data Import](homework-02.qmd) (Module 03)
-- [Homework 3 — Data Transformation with dplyr](homework-03.qmd) (Module 04)
-- [Homework 4 — Data Cleaning and Validation](homework-04.qmd) (Module 05)
-- [Homework 5 — Working with Text, Factors, and Dates](homework-05.qmd) (Module 06)
-- [Homework 6 — Combining and Reshaping Data](homework-06.qmd) (Module 07)
-- [Homework 7 — Descriptive Statistics and Summary Tables](homework-07.qmd) (Module 10)
-- [Homework 8 — Working with Regression Models](homework-08.qmd) (Module 12)
+- [Homework 2 — Data Import and Project Workflow](homework-02.qmd) (Module 03)
+- [Homework 3 — Data Transformation](homework-03.qmd) (Module 04)
+- [Homework 4 — Data Cleaning and Data Types](homework-04.qmd) (Module 06)
+- [Homework 5 — Combining Datasets](homework-05.qmd) (Module 07)
+- [Homework 6 — Reshaping and Exporting Data](homework-06.qmd) (Module 08)
+- [Homework 7 — Descriptive Statistics and Visualization](homework-07.qmd) (Module 10)
+- [Homework 8 — Statistical Analysis and Regression](homework-08.qmd) (Module 12)

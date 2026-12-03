@@ -1,10 +1,14 @@
 ---
-title: "Module 04: Data Transformation with dplyr"
+title: "Module 04: Data Transformation"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Select, filter, arrange and mutate records; use pipes, grouped summaries and conditional recoding.
+Select, filter, arrange and mutate records using dplyr and the pipe.
+
+## Optional enrichment (not assessed)
+
+across() and advanced transformations.
 
 ## Resources
 
@@ -24,4 +28,4 @@ Quiz 4; HW3.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

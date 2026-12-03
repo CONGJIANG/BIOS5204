@@ -1,12 +1,12 @@
 ---
-title: "Homework 7: Descriptive Statistics and Summary Tables"
+title: "Homework 7: Descriptive Statistics and Visualization"
 ---
 
 **Weight:** 6.25% · **Due:** Module 10 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Summarize continuous and categorical variables; create grouped summaries and Table 1 using gtsummary; define a project question and preliminary codebook.
+Create group summaries, a descriptive table and basic figures; interpret the results.
 
 ## Instructions
 

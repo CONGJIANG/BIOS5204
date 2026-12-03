@@ -1,12 +1,12 @@
 ---
-title: "Homework 8: Working with Regression Models"
+title: "Homework 8: Statistical Analysis and Regression"
 ---
 
 **Weight:** 6.25% · **Due:** Module 12 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Fit and interpret lm and glm models; extract estimates and confidence intervals with broom; introduce NHANES survey design and use a provided weighted-analysis template for the project.
+Conduct an appropriate basic statistical test and fit a linear regression model; report estimates, confidence intervals and interpretations.
 
 ## Instructions
 

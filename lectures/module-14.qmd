@@ -1,18 +1,22 @@
 ---
-title: "Module 14: Reproducibility and Reporting"
+title: "Module 14: Applied Statistical Analysis"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Run scripts from a clean session; organize tables and figures; use an optional basic Quarto template; communicate findings and limitations.
+Apply familiar summaries, figures and statistical methods to the project; use the provided survey-analysis template where appropriate; interpret findings.
+
+## Optional enrichment (not assessed)
+
+Survey theory and advanced models.
 
 ## Resources
 
-R4DS: Quarto; instructor notes. See [course resources](../resources.qmd).
+CDC NHANES tutorials; instructor template. See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 14; Milestone 4.
+Quiz 14.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 14; Milestone 4.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*

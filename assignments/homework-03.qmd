@@ -1,12 +1,12 @@
 ---
-title: "Homework 3: Data Transformation with dplyr"
+title: "Homework 3: Data Transformation"
 ---
 
 **Weight:** 6.25% · **Due:** Module 04 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Select, filter, arrange and mutate records; use pipes, grouped summaries and conditional recoding.
+Select, filter, arrange and mutate records using dplyr and the pipe.
 
 ## Instructions
 

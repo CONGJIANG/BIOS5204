@@ -2,20 +2,31 @@
 title: "Lecture materials"
 ---
 
-These are module outlines; recordings, examples and exercises are forthcoming.
+These are module outlines; recordings, examples and exercises are forthcoming. Only core materials are assessed.
+
+## Part I. R Fundamentals and Workflow
 
 - [01 — Introduction to R and RStudio](module-01.qmd)
 - [02 — R Programming Fundamentals](module-02.qmd)
-- [03 — Project Workflow and Data Import](module-03.qmd)
-- [04 — Data Transformation with dplyr](module-04.qmd)
-- [05 — Data Cleaning and Validation](module-05.qmd)
-- [06 — Working with Text, Factors, and Dates](module-06.qmd)
-- [07 — Combining and Reshaping Data](module-07.qmd)
-- [08 — Writing Functions and Debugging](module-08.qmd)
-- [09 — Exploratory Data Analysis and Visualization](module-09.qmd)
-- [10 — Descriptive Statistics and Summary Tables](module-10.qmd)
-- [11 — Statistical Inference in R](module-11.qmd)
-- [12 — Working with Regression Models](module-12.qmd)
-- [13 — Applied Public Health Data Analysis](module-13.qmd)
-- [14 — Reproducibility and Reporting](module-14.qmd)
-- [15 — Final Project Integration](module-15.qmd)
+- [03 — Data Import and Project Workflow](module-03.qmd)
+
+## Part II. Data Management
+
+- [04 — Data Transformation](module-04.qmd)
+- [05 — Data Cleaning](module-05.qmd)
+- [06 — Working with Different Data Types](module-06.qmd)
+- [07 — Combining Datasets](module-07.qmd)
+- [08 — Reshaping and Exporting Data](module-08.qmd)
+
+## Part III. Statistical Analysis and Visualization
+
+- [09 — Descriptive Statistics](module-09.qmd)
+- [10 — Data Visualization](module-10.qmd)
+- [11 — Basic Statistical Analysis](module-11.qmd)
+- [12 — Regression Analysis](module-12.qmd)
+
+## Part IV. Applied Project
+
+- [13 — Applied Data Management](module-13.qmd)
+- [14 — Applied Statistical Analysis](module-14.qmd)
+- [15 — Reporting and Communication](module-15.qmd)

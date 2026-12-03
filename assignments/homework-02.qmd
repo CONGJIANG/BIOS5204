@@ -1,12 +1,12 @@
 ---
-title: "Homework 2: Project Workflow and Data Import"
+title: "Homework 2: Data Import and Project Workflow"
 ---
 
 **Weight:** 6.25% · **Due:** Module 03 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Organize an R project; use relative paths; import CSV, Excel and NHANES XPT files; inspect variable types and metadata.
+Organize a project with relative paths; import CSV and Excel files; inspect dimensions and variable types.
 
 ## Instructions
 

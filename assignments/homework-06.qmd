@@ -1,12 +1,12 @@
 ---
-title: "Homework 6: Combining and Reshaping Data"
+title: "Homework 6: Reshaping and Exporting Data"
 ---
 
-**Weight:** 6.25% · **Due:** Module 07 (exact deadline in Brightspace)
+**Weight:** 6.25% · **Due:** Module 08 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Check keys and join cardinality; bind and join datasets; reshape long and wide data; export results.
+Convert between long and wide formats using a simple repeated-measures example; export a cleaned dataset.
 
 ## Instructions
 

@@ -1,18 +1,22 @@
 ---
-title: "Module 12: Working with Regression Models"
+title: "Module 12: Regression Analysis"
 ---
 
-## Learning objectives
+## Core learning objectives
 
-Fit and interpret lm and glm models; extract estimates and confidence intervals with broom; introduce NHANES survey design and use a provided weighted-analysis template for the project.
+Fit and interpret a linear regression model; extract estimates and confidence intervals; use a guided logistic regression example.
+
+## Optional enrichment (not assessed)
+
+Independent logistic regression if not covered in prerequisites; broom customization.
 
 ## Resources
 
-BIOS 5200 review; broom documentation; CDC NHANES tutorials. See [course resources](../resources.qmd).
+BIOS 5200 review; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-Quiz 12; HW8; Milestone 3.
+Quiz 12; HW8.
 
 ## Lecture notes
 
@@ -24,4 +28,4 @@ Quiz 12; HW8; Milestone 3.
 
 ## Practice
 
-*Guided exercises to be added. Submit graded work through Brightspace.*
+*Guided exercises to be added. Check results and troubleshoot errors as needed. Submit graded work through Brightspace.*
