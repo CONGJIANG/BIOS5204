@@ -61,7 +61,7 @@ and the
 |------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
 | C3: Construct and manage datasets for cross-sectional and longitudinal studies using statistical software. | Import, inspect, recode, subset, merge, reshape and export data; document variable definitions and data provenance.                                                       | Homework 1–6; quizzes; project milestones 1–2.                  |
 | C4: Analyze continuous and categorical data using advanced statistical methods.                            | Identify data quality issues; calculate descriptive statistics; perform and interpret basic tests and regression; debug SAS programs; apply introductory survey analysis. | Homework 7–8; quizzes; project milestones 2–3 and final report. |
-| C5: Create data displays to communicate biostatistical analysis findings to diverse stakeholders.          | Create clear tables and figures; use ODS to export results; communicate findings, uncertainty and limitations to public health and lay audiences.                         | Quizzes; project milestone 4 and final report.                  |
+| C5: Create data displays to communicate biostatistical analysis findings to diverse stakeholders.          | Create clear tables and figures; use Output Delivery System (ODS) to export results; communicate findings, uncertainty and limitations to public health and lay audiences.                         | Quizzes; project milestone 4 and final report.                  |
 
 ## Materials and technology
 
@@ -96,7 +96,7 @@ Each module includes a short graded quiz designed to reinforce key concepts, ass
 
 There are 15 quizzes throughout the semester, each worth 1% of the final course grade. Quizzes may include multiple-choice questions, conceptual questions, code interpretation, and short programming exercises.
 
-All quizzes must be completed independently through Brightspace by the posted deadlines. **The use of AI tools is strictly prohibited when completing quizzes.** See the [Academic integrity and AI use](#academic-integrity-and-ai-use) section below for further details.
+All quizzes must be completed independently through Brightspace by the posted deadlines. **The use of artificial intelligence (AI) tools is strictly prohibited when completing quizzes.** See the [Academic integrity and AI use](#academic-integrity-and-ai-use) section below for further details.
 
 ### Final project (35%)
 
@@ -233,9 +233,13 @@ Academic support: https://www.downstate.edu/education-training/student-services/
 
 The instructor may adjust the schedule or course materials when necessary and will communicate changes in writing through Brightspace, consistent with university policy.
 
-## Tentative course schedule \| Modules 1–8
+## Tentative course schedule | Modules 1–8
 
-Modules are instructional units, not confirmed calendar weeks. Release dates, holidays, spring recess, and final deadlines will be mapped to the official Spring 2027 academic calendar before publication. The course is organized into 15 instructional modules. Each module includes one graded quiz. Specific release dates and submission deadlines will be posted in Brightspace.
+The course is organized into 15 instructional modules, with a spring recess from March 15 to March 21, 2027. Each module includes one graded quiz.
+
+For module dates, lecture materials, and assessment information, please refer to the [Course schedule](https://congjiang.github.io/BIOS5204/schedule.html). Specific release dates and submission deadlines will be posted in Brightspace.
+
+The course schedule is subject to change. Any changes will be communicated through Brightspace.
 
 ### 01 Introduction to SAS
 
