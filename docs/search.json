@@ -1,0 +1,1094 @@
+[
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "",
+    "text": "School of Public Health | Department of Epidemiology and Biostatistics\nDownload syllabus (PDF) · Download syllabus (Word)"
+  },
+  {
+    "objectID": "syllabus.html#course-description",
+    "href": "syllabus.html#course-description",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Course description",
+    "text": "Course description\nThis applied course equips students with practical data management, statistical analysis, and interpretation skills needed for epidemiologic and public health research. Using SAS, students will apply methods introduced in BIOS 5200, develop statistical programming skills, and communicate quantitative findings accurately to professional and nontechnical audiences."
+  },
+  {
+    "objectID": "syllabus.html#prerequisites-and-preparation",
+    "href": "syllabus.html#prerequisites-and-preparation",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Prerequisites and preparation",
+    "text": "Prerequisites and preparation\nBIOS 5200: Principles of Biostatistics; EPID 5200: Principles of Epidemiology (confirm current catalog requirements). Prior programming experience is helpful but is not assumed. Students without prior experience should anticipate additional practice time."
+  },
+  {
+    "objectID": "syllabus.html#course-format",
+    "href": "syllabus.html#course-format",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Course format",
+    "text": "Course format\nThis course allows you to complete all the learning activities online at your own pace before the deadlines. Please review the course schedule below for more details.\nEach weekly module includes recorded instruction, readings, guided SAS demonstrations, hands-on practice, and a graded engagement activity. Materials and submission links will be provided through Brightspace. No required live class meetings are planned. Students are responsible for keeping up with weekly deadlines."
+  },
+  {
+    "objectID": "syllabus.html#competencies-and-learning-objectives",
+    "href": "syllabus.html#competencies-and-learning-objectives",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Competencies and learning objectives",
+    "text": "Competencies and learning objectives\nThis course addresses three concentration-specific competencies (C3–C5) for the MPH in Biostatistics, as defined by the SUNY Downstate School of Public Health. By the end of the course, students are expected to demonstrate these competencies through the associated learning objectives and assessments.\nThe competency numbering follows the school’s established curriculum framework. For the complete list of competencies and their curricular alignment, see the MPH Competencies and the CEPH Accreditation Self-Study (p. 171).\n\n\n\n\n\n\n\n\nCompetency\nLearning objectives\nAssessment\n\n\n\n\nC3: Construct and manage datasets for cross-sectional and longitudinal studies using statistical software.\nImport, inspect, recode, subset, merge, reshape and export data; document variable definitions and data provenance.\nHomework 1–5; module activities; project milestones 1–2.\n\n\nC4: Analyze continuous and categorical data using advanced statistical methods.\nIdentify data quality issues; calculate descriptive statistics; perform and interpret basic tests and regression; debug SAS programs; apply introductory survey analysis.\nHomework 6–8; module activities; project milestones 2–3 and final report.\n\n\nC5: Create data displays to communicate biostatistical analysis findings to diverse stakeholders.\nCreate clear tables and figures; use ODS to export results; communicate findings, uncertainty and limitations to public health and lay audiences.\nModule activities; project milestone 4 and final report."
+  },
+  {
+    "objectID": "syllabus.html#required-materials-and-technology",
+    "href": "syllabus.html#required-materials-and-technology",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Required materials and technology",
+    "text": "Required materials and technology\nDelwiche, L. D., & Slaughter, S. J. (2019). The Little SAS Book: A Primer (6th ed.). SAS Institute. ISBN 978-1642956160. Required text retained from the previous syllabus [confirm availability and requirement].\nSAS OnDemand for Academics / SAS Studio: https://www.sas.com/en_us/software/on-demand-for-academics.html\nBrightspace, a laptop or desktop computer, reliable internet access, and software capable of reading PDF and Word documents. Zoom may be used for optional office hours.\nNHANES documentation and data: https://www.cdc.gov/nchs/nhanes/about/\nSUNY online learning support: https://online.suny.edu/help/ (current contact details and hours to be confirmed)."
+  },
+  {
+    "objectID": "syllabus.html#evaluation-and-grading",
+    "href": "syllabus.html#evaluation-and-grading",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Evaluation and grading",
+    "text": "Evaluation and grading\n\n\n\n\n\n\n\n\nAssessment\nWeight\nDescription\n\n\n\n\nHomework\n50%\n8 assignments, 6.25% each\n\n\nQuizzes\n15%\n15 module activities, 1% each\n\n\nFinal project\n35%\n4 milestones (20%) and final submission (15%)\n\n\nTotal\n100%\nNo separate scheduled exam in this proposed design\n\n\n\n\nHomework (50%)\nAssignments require students to write and run SAS code, inspect logs, check results, and explain findings. Submit the requested code, output, and written answers through Brightspace. Assignments will be graded for correctness, appropriate methods, reproducibility, and interpretation. Detailed instructions and rubrics will accompany each assignment.\n\n\nParticipation and quizzes (15%)\nEach module includes one graded engagement activity, such as a short quiz, coding exercise, or substantive discussion post. Each activity is worth 1% of the course grade. Completion criteria will be stated in Brightspace. Logging in alone does not constitute participation.\n\n\nFinal project (35%)\nStudents will independently develop a CDC-style public health data brief using a designated NHANES cycle and instructor-approved topic. Four staged submissions provide opportunities for feedback before the final report. See the project requirements below.\n\n\nGrading scale\nLetter grades will be assigned according to this table:\n\n\n\n\n\n\n\n\n\n\n\n\n\nA\nA−\nB+\nB\nB−\nC+\nC\nF\n\n\n\n\n96–100\n90–95\n85–89\n80–84\n75–79\n70–74\n60–69\n0–59\n\n\n\nGrade Pleading will not be entertained. The outcome of your grade is completely in your hands. You are advised to schedule your workload and study time from the beginning using a calendar to ensure that you stay on top of activities and due dates. Deadline extensions will only be given when an unusual circumstance is discussed well before the deadline (except, of course, for a sudden illness or other documented event). An “Incomplete” grade can be given only for truly extraordinary circumstances as per SUNY Downstate guidelines.\n\n\nEstimated time commitment\nApproximately 135 hours across the semester: 37.5 hours of instructional activities, 30 hours of reading and review, 40 hours of homework, and 27.5 hours of project work. This averages 9 hours per module; individual needs vary."
+  },
+  {
+    "objectID": "syllabus.html#final-project-public-health-data-brief",
+    "href": "syllabus.html#final-project-public-health-data-brief",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Final project: Public health data brief",
+    "text": "Final project: Public health data brief\nNHANES is the proposed primary dataset because it supports realistic data integration, variable coding, descriptive analysis and public health communication. The instructor will designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved question, define the analytic population, and justify their methods.\n\n\n\n\n\n\n\n\nMilestone\nDue module\nWeight\n\n\n\n\n1. Research question, data sources, preliminary codebook\n10\n5%\n\n\n2. Merged and cleaned analytic dataset, exclusions, updated codebook\n11\n5%\n\n\n3. Statistical analysis, preliminary tables, interpretation\n12\n5%\n\n\n4. Figures and draft findings, limitations\n14\n5%\n\n\nFinal data brief and reproducibility package\n15\n15%\n\n\n\n\nRequired final deliverables\nA 3–5 page PDF data brief including background, research question, methods, results, tables or figures, limitations, and public health implications; SAS program(s); SAS log(s); cleaned analytic dataset; and variable codebook. Code must reproduce the reported results.\n\n\nSurvey analysis and interpretation\nStudents will learn how sampling weights, strata and primary sampling units affect NHANES estimates and uncertainty. Population-level estimates must use appropriate survey procedures and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.\n\n\nProposed final submission rubric (15 course points)\n\n\n\nCriterion\nPoints\n\n\n\n\nResearch question and appropriate methods\n3\n\n\nData management and reproducible SAS code\n4\n\n\nStatistical accuracy and interpretation\n4\n\n\nTables, figures and communication\n3\n\n\nLimitations and documentation\n1\n\n\n\nMilestone-specific rubrics will be posted in Brightspace."
+  },
+  {
+    "objectID": "syllabus.html#course-policies-and-expectations",
+    "href": "syllabus.html#course-policies-and-expectations",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Course policies and expectations",
+    "text": "Course policies and expectations\n\nAttendance and engagement\nStudents are expected to participate in every weekly module, check Brightspace regularly, and complete required activities on time. The Spring 2026 syllabus specifies an 85% attendance requirement; the applicable asynchronous attendance definition, absence threshold, exceptions, and consequences must be confirmed with the School of Public Health before this draft is issued.\n\n\nSubmission and late work\nAll assignments must be submitted through the designated Brightspace submission link by 11:59 p.m. Eastern Time on the posted due date.\nLate days. Each student is allocated three late days (72 hours) for the entire semester, which may be used for homework assignments without penalty or prior approval. Late time is calculated in hourly increments, rounded up to the next whole hour. For example, submitting an assignment one minute after the deadline uses one hour of the available late-day allowance.\nStudents must keep track of their remaining late days and indicate the amount used for each late submission and the remaining balance. The official submission timestamp recorded in Brightspace will be used to determine lateness. The 72-hour late-day allowance is fixed for the entire semester and cannot be replenished.\nLate penalties. After the late-day allowance is exhausted, late homework submissions will be penalized at a rate of 25% of the total possible points per day, prorated by the hour. For example, a submission two days overdue with no remaining allowance is eligible for a maximum of 50% credit.\nMaximum extension. Homework submitted more than five days (120 hours) after the original deadline will receive a grade of zero, regardless of any remaining late-day allowance, unless an extension has been approved by the instructor under exceptional circumstances. Missing homework assignments will also receive a grade of zero.\nQuizzes. The late-day allowance does not apply to quizzes. Quizzes not completed by the posted deadline will receive a grade of zero unless an extension has been approved by the instructor.\nFinal project. The late-day allowance does not apply to the final project. Late final project submissions will not be accepted except under documented extenuating circumstances approved by the instructor.\nExceptional circumstances. Students experiencing serious illness, emergencies, or other documented extenuating circumstances should contact the instructor as soon as possible, preferably before the deadline. University-approved accommodations and applicable university policies take precedence over the general late-work policy.\nAll coursework must be submitted by the end of the semester unless otherwise authorized under SUNY Downstate policies.\n\n\nAcademic integrity and AI use\nAll submitted work must reflect the student’s own understanding and comply with SUNY Downstate academic integrity requirements. The prior syllabus prohibits ChatGPT and other AI composition software. Pending approval of a revised policy, students should not use generative AI to produce submitted code, answers, interpretations, or reports. Any permitted use for learning or debugging, disclosure requirements, and assessment-specific restrictions will be clarified before the semester [TBD].\nSPH student handbook: https://www.downstate.edu/education-training/school-of-public-health/for-current-students/handbooks.html\nUniversity student handbook: https://www.downstate.edu/education-training/student-affairs/student-handbook.html\n\n\nCommunication and support\nUse university email or the designated Brightspace discussion forum for questions. Proposed response time: within two business days. Optional virtual office hours will be available by appointment. Students are encouraged to seek assistance early and communicate respectfully.\n\n\nAccessibility and institutional policies\nSUNY Downstate is committed to making reasonable accommodations in its academic programs, thus insuring maximum participation by all students with disabilities. Every attempt will be made to accommodate qualified students with disabilities. It is required that you contact the Office of Student Affairs to request accommodations. The Office of Student Affairs coordinates arrangements for students with disabilities. Please note that services are confidential, may take time to put into place and are not retroactive.\nEmail: studentaffairs@downstate.edu; Location: BSB 1-114; Phone: (718) 270-2187. [Confirm current contact information and policy wording.]\n\n\nStudent wellness\nStudents are encouraged to seek support early. Student counseling: (718) 270-1408; https://www.downstate.edu/education-training/student-services/student-counseling/index.html. Academic support: https://www.downstate.edu/education-training/student-services/academic-services/index.html. [Confirm current resources.]\nThe instructor may adjust the schedule or course materials when necessary and will communicate changes in writing through Brightspace, consistent with university policy."
+  },
+  {
+    "objectID": "syllabus.html#tentative-course-schedule-modules-18",
+    "href": "syllabus.html#tentative-course-schedule-modules-18",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Tentative course schedule | Modules 1–8",
+    "text": "Tentative course schedule | Modules 1–8\nModules are instructional units, not confirmed calendar weeks. Release dates, holidays, spring recess, and final deadlines will be mapped to the official Spring 2027 academic calendar before publication. Each module includes one graded engagement activity (E).\n\n01 Introduction to SAS\nSet up SAS Studio; understand DATA and PROC steps; run a program and inspect its log.\nResources: Chapter 1. | Assessment: E1; HW1.\n\n\n02 Import and inspect data\nImport CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values.\nResources: Chapter 2. | Assessment: E2; HW2.\n\n\n03 Modify datasets\nCreate and recode variables; apply arithmetic, character and date functions; use conditional logic.\nResources: Chapter 3. | Assessment: E3; HW3.\n\n\n04 Combine datasets\nAppend and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins.\nResources: Chapter 6. | Assessment: E4; HW4.\n\n\n05 Reshape and export data\nConvert between long and wide formats; use PROC TRANSPOSE and export procedures.\nResources: Chapter 10. | Assessment: E5; HW5.\n\n\n06 Data quality and cleaning\nIdentify missingness, implausible values and duplicates; subset and sort records; document cleaning decisions.\nResources: Chapter 4; instructor notes. | Assessment: E6; HW6.\n\n\n07 Descriptive statistics and tables\nSummarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables.\nResources: Chapter 9; instructor notes. | Assessment: E7; HW7.\n\n\n08 Basic statistical analysis\nApply selected tests, correlation and introductory regression; interpret estimates and uncertainty.\nResources: Instructor notes; BIOS 5200 review. | Assessment: E8; HW8."
+  },
+  {
+    "objectID": "syllabus.html#tentative-course-schedule-modules-915",
+    "href": "syllabus.html#tentative-course-schedule-modules-915",
+    "title": "BIOS 5204: Statistical Computer Application",
+    "section": "Tentative course schedule | Modules 9–15",
+    "text": "Tentative course schedule | Modules 9–15\n\n09 Debugging and reproducibility\nInterpret errors and warnings; validate outputs; organize scripts and document analysis decisions.\nResources: Chapter 11. | Assessment: E9; project preparation.\n\n\n10 NHANES: data and question\nIdentify survey components and documentation; import selected files; define a question and codebook.\nResources: CDC NHANES documentation. | Assessment: E10; milestone 1.\n\n\n11 NHANES: analytic dataset\nMerge component files; define eligibility; recode variables; document exclusions and missingness.\nResources: CDC NHANES documentation. | Assessment: E11; milestone 2.\n\n\n12 NHANES: statistical analysis\nIntroduce weights, strata and clusters; use appropriate survey procedures; interpret preliminary findings.\nResources: CDC tutorials; instructor notes. | Assessment: E12; milestone 3.\n\n\n13 Reporting and ODS\nCustomize output; export tables; create datasets from procedure output; improve reproducibility.\nResources: Chapter 5. | Assessment: E13.\n\n\n14 Data visualization\nCreate and refine bar charts, histograms, box plots and scatterplots using PROC SGPLOT.\nResources: Chapter 8. | Assessment: E14; milestone 4.\n\n\n15 Communicating findings\nExplain findings to professional and lay audiences; discuss uncertainty and limitations; finalize data brief.\nResources: Instructor readings. | Assessment: E15; final project.\nAll textbook chapter references are provisional and should be checked against the selected edition. Additional datasets, examples, videos and readings will be posted in Brightspace."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "SAS OnDemand for Academics\nNHANES\nSUNY online learning support"
+  },
+  {
+    "objectID": "resources.html#software-and-data",
+    "href": "resources.html#software-and-data",
+    "title": "Resources",
+    "section": "",
+    "text": "SAS OnDemand for Academics\nNHANES\nSUNY online learning support"
+  },
+  {
+    "objectID": "resources.html#textbook",
+    "href": "resources.html#textbook",
+    "title": "Resources",
+    "section": "Textbook",
+    "text": "Textbook\nDelwiche and Slaughter (2019). The Little SAS Book: A Primer, sixth edition. Requirement pending confirmation."
+  },
+  {
+    "objectID": "lectures/module-15.html",
+    "href": "lectures/module-15.html",
+    "title": "Module 15: Communicating findings",
+    "section": "",
+    "text": "Explain findings to professional and lay audiences; discuss uncertainty and limitations; finalize data brief."
+  },
+  {
+    "objectID": "lectures/module-15.html#learning-objectives",
+    "href": "lectures/module-15.html#learning-objectives",
+    "title": "Module 15: Communicating findings",
+    "section": "",
+    "text": "Explain findings to professional and lay audiences; discuss uncertainty and limitations; finalize data brief."
+  },
+  {
+    "objectID": "lectures/module-15.html#resources",
+    "href": "lectures/module-15.html#resources",
+    "title": "Module 15: Communicating findings",
+    "section": "Resources",
+    "text": "Resources\nInstructor readings."
+  },
+  {
+    "objectID": "lectures/module-15.html#assessment",
+    "href": "lectures/module-15.html#assessment",
+    "title": "Module 15: Communicating findings",
+    "section": "Assessment",
+    "text": "Assessment\nE15; final project."
+  },
+  {
+    "objectID": "lectures/module-15.html#lecture-notes",
+    "href": "lectures/module-15.html#lecture-notes",
+    "title": "Module 15: Communicating findings",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-15.html#sas-demonstration",
+    "href": "lectures/module-15.html#sas-demonstration",
+    "title": "Module 15: Communicating findings",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-15.html#practice",
+    "href": "lectures/module-15.html#practice",
+    "title": "Module 15: Communicating findings",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-13.html",
+    "href": "lectures/module-13.html",
+    "title": "Module 13: Reporting and ODS",
+    "section": "",
+    "text": "Customize output; export tables; create datasets from procedure output; improve reproducibility."
+  },
+  {
+    "objectID": "lectures/module-13.html#learning-objectives",
+    "href": "lectures/module-13.html#learning-objectives",
+    "title": "Module 13: Reporting and ODS",
+    "section": "",
+    "text": "Customize output; export tables; create datasets from procedure output; improve reproducibility."
+  },
+  {
+    "objectID": "lectures/module-13.html#resources",
+    "href": "lectures/module-13.html#resources",
+    "title": "Module 13: Reporting and ODS",
+    "section": "Resources",
+    "text": "Resources\nChapter 5."
+  },
+  {
+    "objectID": "lectures/module-13.html#assessment",
+    "href": "lectures/module-13.html#assessment",
+    "title": "Module 13: Reporting and ODS",
+    "section": "Assessment",
+    "text": "Assessment\nE13."
+  },
+  {
+    "objectID": "lectures/module-13.html#lecture-notes",
+    "href": "lectures/module-13.html#lecture-notes",
+    "title": "Module 13: Reporting and ODS",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-13.html#sas-demonstration",
+    "href": "lectures/module-13.html#sas-demonstration",
+    "title": "Module 13: Reporting and ODS",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-13.html#practice",
+    "href": "lectures/module-13.html#practice",
+    "title": "Module 13: Reporting and ODS",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-11.html",
+    "href": "lectures/module-11.html",
+    "title": "Module 11: NHANES: analytic dataset",
+    "section": "",
+    "text": "Merge component files; define eligibility; recode variables; document exclusions and missingness."
+  },
+  {
+    "objectID": "lectures/module-11.html#learning-objectives",
+    "href": "lectures/module-11.html#learning-objectives",
+    "title": "Module 11: NHANES: analytic dataset",
+    "section": "",
+    "text": "Merge component files; define eligibility; recode variables; document exclusions and missingness."
+  },
+  {
+    "objectID": "lectures/module-11.html#resources",
+    "href": "lectures/module-11.html#resources",
+    "title": "Module 11: NHANES: analytic dataset",
+    "section": "Resources",
+    "text": "Resources\nCDC NHANES documentation."
+  },
+  {
+    "objectID": "lectures/module-11.html#assessment",
+    "href": "lectures/module-11.html#assessment",
+    "title": "Module 11: NHANES: analytic dataset",
+    "section": "Assessment",
+    "text": "Assessment\nE11; milestone 2."
+  },
+  {
+    "objectID": "lectures/module-11.html#lecture-notes",
+    "href": "lectures/module-11.html#lecture-notes",
+    "title": "Module 11: NHANES: analytic dataset",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-11.html#sas-demonstration",
+    "href": "lectures/module-11.html#sas-demonstration",
+    "title": "Module 11: NHANES: analytic dataset",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-11.html#practice",
+    "href": "lectures/module-11.html#practice",
+    "title": "Module 11: NHANES: analytic dataset",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-09.html",
+    "href": "lectures/module-09.html",
+    "title": "Module 09: Debugging and reproducibility",
+    "section": "",
+    "text": "Interpret errors and warnings; validate outputs; organize scripts and document analysis decisions."
+  },
+  {
+    "objectID": "lectures/module-09.html#learning-objectives",
+    "href": "lectures/module-09.html#learning-objectives",
+    "title": "Module 09: Debugging and reproducibility",
+    "section": "",
+    "text": "Interpret errors and warnings; validate outputs; organize scripts and document analysis decisions."
+  },
+  {
+    "objectID": "lectures/module-09.html#resources",
+    "href": "lectures/module-09.html#resources",
+    "title": "Module 09: Debugging and reproducibility",
+    "section": "Resources",
+    "text": "Resources\nChapter 11."
+  },
+  {
+    "objectID": "lectures/module-09.html#assessment",
+    "href": "lectures/module-09.html#assessment",
+    "title": "Module 09: Debugging and reproducibility",
+    "section": "Assessment",
+    "text": "Assessment\nE9; project preparation."
+  },
+  {
+    "objectID": "lectures/module-09.html#lecture-notes",
+    "href": "lectures/module-09.html#lecture-notes",
+    "title": "Module 09: Debugging and reproducibility",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-09.html#sas-demonstration",
+    "href": "lectures/module-09.html#sas-demonstration",
+    "title": "Module 09: Debugging and reproducibility",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-09.html#practice",
+    "href": "lectures/module-09.html#practice",
+    "title": "Module 09: Debugging and reproducibility",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-07.html",
+    "href": "lectures/module-07.html",
+    "title": "Module 07: Descriptive statistics and tables",
+    "section": "",
+    "text": "Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables."
+  },
+  {
+    "objectID": "lectures/module-07.html#learning-objectives",
+    "href": "lectures/module-07.html#learning-objectives",
+    "title": "Module 07: Descriptive statistics and tables",
+    "section": "",
+    "text": "Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables."
+  },
+  {
+    "objectID": "lectures/module-07.html#resources",
+    "href": "lectures/module-07.html#resources",
+    "title": "Module 07: Descriptive statistics and tables",
+    "section": "Resources",
+    "text": "Resources\nChapter 9; instructor notes."
+  },
+  {
+    "objectID": "lectures/module-07.html#assessment",
+    "href": "lectures/module-07.html#assessment",
+    "title": "Module 07: Descriptive statistics and tables",
+    "section": "Assessment",
+    "text": "Assessment\nE7; HW7."
+  },
+  {
+    "objectID": "lectures/module-07.html#lecture-notes",
+    "href": "lectures/module-07.html#lecture-notes",
+    "title": "Module 07: Descriptive statistics and tables",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-07.html#sas-demonstration",
+    "href": "lectures/module-07.html#sas-demonstration",
+    "title": "Module 07: Descriptive statistics and tables",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-07.html#practice",
+    "href": "lectures/module-07.html#practice",
+    "title": "Module 07: Descriptive statistics and tables",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-05.html",
+    "href": "lectures/module-05.html",
+    "title": "Module 05: Reshape and export data",
+    "section": "",
+    "text": "Convert between long and wide formats; use PROC TRANSPOSE and export procedures."
+  },
+  {
+    "objectID": "lectures/module-05.html#learning-objectives",
+    "href": "lectures/module-05.html#learning-objectives",
+    "title": "Module 05: Reshape and export data",
+    "section": "",
+    "text": "Convert between long and wide formats; use PROC TRANSPOSE and export procedures."
+  },
+  {
+    "objectID": "lectures/module-05.html#resources",
+    "href": "lectures/module-05.html#resources",
+    "title": "Module 05: Reshape and export data",
+    "section": "Resources",
+    "text": "Resources\nChapter 10."
+  },
+  {
+    "objectID": "lectures/module-05.html#assessment",
+    "href": "lectures/module-05.html#assessment",
+    "title": "Module 05: Reshape and export data",
+    "section": "Assessment",
+    "text": "Assessment\nE5; HW5."
+  },
+  {
+    "objectID": "lectures/module-05.html#lecture-notes",
+    "href": "lectures/module-05.html#lecture-notes",
+    "title": "Module 05: Reshape and export data",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-05.html#sas-demonstration",
+    "href": "lectures/module-05.html#sas-demonstration",
+    "title": "Module 05: Reshape and export data",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-05.html#practice",
+    "href": "lectures/module-05.html#practice",
+    "title": "Module 05: Reshape and export data",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-03.html",
+    "href": "lectures/module-03.html",
+    "title": "Module 03: Modify datasets",
+    "section": "",
+    "text": "Create and recode variables; apply arithmetic, character and date functions; use conditional logic."
+  },
+  {
+    "objectID": "lectures/module-03.html#learning-objectives",
+    "href": "lectures/module-03.html#learning-objectives",
+    "title": "Module 03: Modify datasets",
+    "section": "",
+    "text": "Create and recode variables; apply arithmetic, character and date functions; use conditional logic."
+  },
+  {
+    "objectID": "lectures/module-03.html#resources",
+    "href": "lectures/module-03.html#resources",
+    "title": "Module 03: Modify datasets",
+    "section": "Resources",
+    "text": "Resources\nChapter 3."
+  },
+  {
+    "objectID": "lectures/module-03.html#assessment",
+    "href": "lectures/module-03.html#assessment",
+    "title": "Module 03: Modify datasets",
+    "section": "Assessment",
+    "text": "Assessment\nE3; HW3."
+  },
+  {
+    "objectID": "lectures/module-03.html#lecture-notes",
+    "href": "lectures/module-03.html#lecture-notes",
+    "title": "Module 03: Modify datasets",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-03.html#sas-demonstration",
+    "href": "lectures/module-03.html#sas-demonstration",
+    "title": "Module 03: Modify datasets",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-03.html#practice",
+    "href": "lectures/module-03.html#practice",
+    "title": "Module 03: Modify datasets",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-01.html",
+    "href": "lectures/module-01.html",
+    "title": "Module 01: Introduction to SAS",
+    "section": "",
+    "text": "Set up SAS Studio; understand DATA and PROC steps; run a program and inspect its log."
+  },
+  {
+    "objectID": "lectures/module-01.html#learning-objectives",
+    "href": "lectures/module-01.html#learning-objectives",
+    "title": "Module 01: Introduction to SAS",
+    "section": "",
+    "text": "Set up SAS Studio; understand DATA and PROC steps; run a program and inspect its log."
+  },
+  {
+    "objectID": "lectures/module-01.html#resources",
+    "href": "lectures/module-01.html#resources",
+    "title": "Module 01: Introduction to SAS",
+    "section": "Resources",
+    "text": "Resources\nChapter 1."
+  },
+  {
+    "objectID": "lectures/module-01.html#assessment",
+    "href": "lectures/module-01.html#assessment",
+    "title": "Module 01: Introduction to SAS",
+    "section": "Assessment",
+    "text": "Assessment\nE1; HW1."
+  },
+  {
+    "objectID": "lectures/module-01.html#lecture-notes",
+    "href": "lectures/module-01.html#lecture-notes",
+    "title": "Module 01: Introduction to SAS",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-01.html#sas-demonstration",
+    "href": "lectures/module-01.html#sas-demonstration",
+    "title": "Module 01: Introduction to SAS",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-01.html#practice",
+    "href": "lectures/module-01.html#practice",
+    "title": "Module 01: Introduction to SAS",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Statistical Computer Application",
+    "section": "",
+    "text": "Cong Jiang, PhD | SUNY Downstate School of Public Health\nLearn practical statistical programming, data management, analysis and communication using SAS and public health data.\n\n\n\n\n\n\nNoteCourse site under development\n\n\n\nThe syllabus is a draft. Official dates, policies and assessment instructions will be confirmed through Brightspace.\n\n\n\nCourse syllabus\nWeekly schedule\nLecture materials\nHomework\nNHANES final project\nSoftware and resources\n\nFormat: Online asynchronous · Credits: 3\nBrightspace is the official platform for submissions, grades and course announcements."
+  },
+  {
+    "objectID": "assignments/homework-08.html",
+    "href": "assignments/homework-08.html",
+    "title": "Homework 8: Basic statistical analysis",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-08.html#skills-assessed",
+    "href": "assignments/homework-08.html#skills-assessed",
+    "title": "Homework 8: Basic statistical analysis",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nApply selected tests, correlation and introductory regression; interpret estimates and uncertainty."
+  },
+  {
+    "objectID": "assignments/homework-08.html#instructions",
+    "href": "assignments/homework-08.html#instructions",
+    "title": "Homework 8: Basic statistical analysis",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-08.html#submission",
+    "href": "assignments/homework-08.html#submission",
+    "title": "Homework 8: Basic statistical analysis",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/homework-06.html",
+    "href": "assignments/homework-06.html",
+    "title": "Homework 6: Data quality and cleaning",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-06.html#skills-assessed",
+    "href": "assignments/homework-06.html#skills-assessed",
+    "title": "Homework 6: Data quality and cleaning",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nIdentify missingness, implausible values and duplicates; subset and sort records; document cleaning decisions."
+  },
+  {
+    "objectID": "assignments/homework-06.html#instructions",
+    "href": "assignments/homework-06.html#instructions",
+    "title": "Homework 6: Data quality and cleaning",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-06.html#submission",
+    "href": "assignments/homework-06.html#submission",
+    "title": "Homework 6: Data quality and cleaning",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/homework-04.html",
+    "href": "assignments/homework-04.html",
+    "title": "Homework 4: Combine datasets",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-04.html#skills-assessed",
+    "href": "assignments/homework-04.html#skills-assessed",
+    "title": "Homework 4: Combine datasets",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nAppend and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins."
+  },
+  {
+    "objectID": "assignments/homework-04.html#instructions",
+    "href": "assignments/homework-04.html#instructions",
+    "title": "Homework 4: Combine datasets",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-04.html#submission",
+    "href": "assignments/homework-04.html#submission",
+    "title": "Homework 4: Combine datasets",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/homework-02.html",
+    "href": "assignments/homework-02.html",
+    "title": "Homework 2: Import and inspect data",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-02.html#skills-assessed",
+    "href": "assignments/homework-02.html#skills-assessed",
+    "title": "Homework 2: Import and inspect data",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nImport CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values."
+  },
+  {
+    "objectID": "assignments/homework-02.html#instructions",
+    "href": "assignments/homework-02.html#instructions",
+    "title": "Homework 2: Import and inspect data",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-02.html#submission",
+    "href": "assignments/homework-02.html#submission",
+    "title": "Homework 2: Import and inspect data",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/homework-01.html",
+    "href": "assignments/homework-01.html",
+    "title": "Homework 1: Introduction to SAS",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-01.html#skills-assessed",
+    "href": "assignments/homework-01.html#skills-assessed",
+    "title": "Homework 1: Introduction to SAS",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nSet up SAS Studio; understand DATA and PROC steps; run a program and inspect its log."
+  },
+  {
+    "objectID": "assignments/homework-01.html#instructions",
+    "href": "assignments/homework-01.html#instructions",
+    "title": "Homework 1: Introduction to SAS",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-01.html#submission",
+    "href": "assignments/homework-01.html#submission",
+    "title": "Homework 1: Introduction to SAS",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/homework-03.html",
+    "href": "assignments/homework-03.html",
+    "title": "Homework 3: Modify datasets",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-03.html#skills-assessed",
+    "href": "assignments/homework-03.html#skills-assessed",
+    "title": "Homework 3: Modify datasets",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nCreate and recode variables; apply arithmetic, character and date functions; use conditional logic."
+  },
+  {
+    "objectID": "assignments/homework-03.html#instructions",
+    "href": "assignments/homework-03.html#instructions",
+    "title": "Homework 3: Modify datasets",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-03.html#submission",
+    "href": "assignments/homework-03.html#submission",
+    "title": "Homework 3: Modify datasets",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/homework-05.html",
+    "href": "assignments/homework-05.html",
+    "title": "Homework 5: Reshape and export data",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-05.html#skills-assessed",
+    "href": "assignments/homework-05.html#skills-assessed",
+    "title": "Homework 5: Reshape and export data",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nConvert between long and wide formats; use PROC TRANSPOSE and export procedures."
+  },
+  {
+    "objectID": "assignments/homework-05.html#instructions",
+    "href": "assignments/homework-05.html#instructions",
+    "title": "Homework 5: Reshape and export data",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-05.html#submission",
+    "href": "assignments/homework-05.html#submission",
+    "title": "Homework 5: Reshape and export data",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/homework-07.html",
+    "href": "assignments/homework-07.html",
+    "title": "Homework 7: Descriptive statistics and tables",
+    "section": "",
+    "text": "Weight: 6.25% · Due: TBD"
+  },
+  {
+    "objectID": "assignments/homework-07.html#skills-assessed",
+    "href": "assignments/homework-07.html#skills-assessed",
+    "title": "Homework 7: Descriptive statistics and tables",
+    "section": "Skills assessed",
+    "text": "Skills assessed\nSummarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables."
+  },
+  {
+    "objectID": "assignments/homework-07.html#instructions",
+    "href": "assignments/homework-07.html#instructions",
+    "title": "Homework 7: Descriptive statistics and tables",
+    "section": "Instructions",
+    "text": "Instructions\nAssignment questions, dataset and rubric to be developed."
+  },
+  {
+    "objectID": "assignments/homework-07.html#submission",
+    "href": "assignments/homework-07.html#submission",
+    "title": "Homework 7: Descriptive statistics and tables",
+    "section": "Submission",
+    "text": "Submission\nSubmit requested SAS code, output and written answers through Brightspace. See the syllabus for course policies."
+  },
+  {
+    "objectID": "assignments/index.html",
+    "href": "assignments/index.html",
+    "title": "Homework",
+    "section": "",
+    "text": "Eight assignments, each worth 6.25% of the course grade. Detailed prompts, rubrics and deadlines will be posted in Brightspace.\n\nHomework 1 — Introduction to SAS\nHomework 2 — Import and inspect data\nHomework 3 — Modify datasets\nHomework 4 — Combine datasets\nHomework 5 — Reshape and export data\nHomework 6 — Data quality and cleaning\nHomework 7 — Descriptive statistics and tables\nHomework 8 — Basic statistical analysis"
+  },
+  {
+    "objectID": "lectures/index.html",
+    "href": "lectures/index.html",
+    "title": "Lecture materials",
+    "section": "",
+    "text": "These are module outlines; recordings, examples and exercises are forthcoming.\n\n01 — Introduction to SAS\n02 — Import and inspect data\n03 — Modify datasets\n04 — Combine datasets\n05 — Reshape and export data\n06 — Data quality and cleaning\n07 — Descriptive statistics and tables\n08 — Basic statistical analysis\n09 — Debugging and reproducibility\n10 — NHANES: data and question\n11 — NHANES: analytic dataset\n12 — NHANES: statistical analysis\n13 — Reporting and ODS\n14 — Data visualization\n15 — Communicating findings"
+  },
+  {
+    "objectID": "lectures/module-02.html",
+    "href": "lectures/module-02.html",
+    "title": "Module 02: Import and inspect data",
+    "section": "",
+    "text": "Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values."
+  },
+  {
+    "objectID": "lectures/module-02.html#learning-objectives",
+    "href": "lectures/module-02.html#learning-objectives",
+    "title": "Module 02: Import and inspect data",
+    "section": "",
+    "text": "Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values."
+  },
+  {
+    "objectID": "lectures/module-02.html#resources",
+    "href": "lectures/module-02.html#resources",
+    "title": "Module 02: Import and inspect data",
+    "section": "Resources",
+    "text": "Resources\nChapter 2."
+  },
+  {
+    "objectID": "lectures/module-02.html#assessment",
+    "href": "lectures/module-02.html#assessment",
+    "title": "Module 02: Import and inspect data",
+    "section": "Assessment",
+    "text": "Assessment\nE2; HW2."
+  },
+  {
+    "objectID": "lectures/module-02.html#lecture-notes",
+    "href": "lectures/module-02.html#lecture-notes",
+    "title": "Module 02: Import and inspect data",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-02.html#sas-demonstration",
+    "href": "lectures/module-02.html#sas-demonstration",
+    "title": "Module 02: Import and inspect data",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-02.html#practice",
+    "href": "lectures/module-02.html#practice",
+    "title": "Module 02: Import and inspect data",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-04.html",
+    "href": "lectures/module-04.html",
+    "title": "Module 04: Combine datasets",
+    "section": "",
+    "text": "Append and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins."
+  },
+  {
+    "objectID": "lectures/module-04.html#learning-objectives",
+    "href": "lectures/module-04.html#learning-objectives",
+    "title": "Module 04: Combine datasets",
+    "section": "",
+    "text": "Append and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins."
+  },
+  {
+    "objectID": "lectures/module-04.html#resources",
+    "href": "lectures/module-04.html#resources",
+    "title": "Module 04: Combine datasets",
+    "section": "Resources",
+    "text": "Resources\nChapter 6."
+  },
+  {
+    "objectID": "lectures/module-04.html#assessment",
+    "href": "lectures/module-04.html#assessment",
+    "title": "Module 04: Combine datasets",
+    "section": "Assessment",
+    "text": "Assessment\nE4; HW4."
+  },
+  {
+    "objectID": "lectures/module-04.html#lecture-notes",
+    "href": "lectures/module-04.html#lecture-notes",
+    "title": "Module 04: Combine datasets",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-04.html#sas-demonstration",
+    "href": "lectures/module-04.html#sas-demonstration",
+    "title": "Module 04: Combine datasets",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-04.html#practice",
+    "href": "lectures/module-04.html#practice",
+    "title": "Module 04: Combine datasets",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-06.html",
+    "href": "lectures/module-06.html",
+    "title": "Module 06: Data quality and cleaning",
+    "section": "",
+    "text": "Identify missingness, implausible values and duplicates; subset and sort records; document cleaning decisions."
+  },
+  {
+    "objectID": "lectures/module-06.html#learning-objectives",
+    "href": "lectures/module-06.html#learning-objectives",
+    "title": "Module 06: Data quality and cleaning",
+    "section": "",
+    "text": "Identify missingness, implausible values and duplicates; subset and sort records; document cleaning decisions."
+  },
+  {
+    "objectID": "lectures/module-06.html#resources",
+    "href": "lectures/module-06.html#resources",
+    "title": "Module 06: Data quality and cleaning",
+    "section": "Resources",
+    "text": "Resources\nChapter 4; instructor notes."
+  },
+  {
+    "objectID": "lectures/module-06.html#assessment",
+    "href": "lectures/module-06.html#assessment",
+    "title": "Module 06: Data quality and cleaning",
+    "section": "Assessment",
+    "text": "Assessment\nE6; HW6."
+  },
+  {
+    "objectID": "lectures/module-06.html#lecture-notes",
+    "href": "lectures/module-06.html#lecture-notes",
+    "title": "Module 06: Data quality and cleaning",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-06.html#sas-demonstration",
+    "href": "lectures/module-06.html#sas-demonstration",
+    "title": "Module 06: Data quality and cleaning",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-06.html#practice",
+    "href": "lectures/module-06.html#practice",
+    "title": "Module 06: Data quality and cleaning",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-08.html",
+    "href": "lectures/module-08.html",
+    "title": "Module 08: Basic statistical analysis",
+    "section": "",
+    "text": "Apply selected tests, correlation and introductory regression; interpret estimates and uncertainty."
+  },
+  {
+    "objectID": "lectures/module-08.html#learning-objectives",
+    "href": "lectures/module-08.html#learning-objectives",
+    "title": "Module 08: Basic statistical analysis",
+    "section": "",
+    "text": "Apply selected tests, correlation and introductory regression; interpret estimates and uncertainty."
+  },
+  {
+    "objectID": "lectures/module-08.html#resources",
+    "href": "lectures/module-08.html#resources",
+    "title": "Module 08: Basic statistical analysis",
+    "section": "Resources",
+    "text": "Resources\nInstructor notes; BIOS 5200 review."
+  },
+  {
+    "objectID": "lectures/module-08.html#assessment",
+    "href": "lectures/module-08.html#assessment",
+    "title": "Module 08: Basic statistical analysis",
+    "section": "Assessment",
+    "text": "Assessment\nE8; HW8."
+  },
+  {
+    "objectID": "lectures/module-08.html#lecture-notes",
+    "href": "lectures/module-08.html#lecture-notes",
+    "title": "Module 08: Basic statistical analysis",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-08.html#sas-demonstration",
+    "href": "lectures/module-08.html#sas-demonstration",
+    "title": "Module 08: Basic statistical analysis",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-08.html#practice",
+    "href": "lectures/module-08.html#practice",
+    "title": "Module 08: Basic statistical analysis",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-10.html",
+    "href": "lectures/module-10.html",
+    "title": "Module 10: NHANES: data and question",
+    "section": "",
+    "text": "Identify survey components and documentation; import selected files; define a question and codebook."
+  },
+  {
+    "objectID": "lectures/module-10.html#learning-objectives",
+    "href": "lectures/module-10.html#learning-objectives",
+    "title": "Module 10: NHANES: data and question",
+    "section": "",
+    "text": "Identify survey components and documentation; import selected files; define a question and codebook."
+  },
+  {
+    "objectID": "lectures/module-10.html#resources",
+    "href": "lectures/module-10.html#resources",
+    "title": "Module 10: NHANES: data and question",
+    "section": "Resources",
+    "text": "Resources\nCDC NHANES documentation."
+  },
+  {
+    "objectID": "lectures/module-10.html#assessment",
+    "href": "lectures/module-10.html#assessment",
+    "title": "Module 10: NHANES: data and question",
+    "section": "Assessment",
+    "text": "Assessment\nE10; milestone 1."
+  },
+  {
+    "objectID": "lectures/module-10.html#lecture-notes",
+    "href": "lectures/module-10.html#lecture-notes",
+    "title": "Module 10: NHANES: data and question",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-10.html#sas-demonstration",
+    "href": "lectures/module-10.html#sas-demonstration",
+    "title": "Module 10: NHANES: data and question",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-10.html#practice",
+    "href": "lectures/module-10.html#practice",
+    "title": "Module 10: NHANES: data and question",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-12.html",
+    "href": "lectures/module-12.html",
+    "title": "Module 12: NHANES: statistical analysis",
+    "section": "",
+    "text": "Introduce weights, strata and clusters; use appropriate survey procedures; interpret preliminary findings."
+  },
+  {
+    "objectID": "lectures/module-12.html#learning-objectives",
+    "href": "lectures/module-12.html#learning-objectives",
+    "title": "Module 12: NHANES: statistical analysis",
+    "section": "",
+    "text": "Introduce weights, strata and clusters; use appropriate survey procedures; interpret preliminary findings."
+  },
+  {
+    "objectID": "lectures/module-12.html#resources",
+    "href": "lectures/module-12.html#resources",
+    "title": "Module 12: NHANES: statistical analysis",
+    "section": "Resources",
+    "text": "Resources\nCDC tutorials; instructor notes."
+  },
+  {
+    "objectID": "lectures/module-12.html#assessment",
+    "href": "lectures/module-12.html#assessment",
+    "title": "Module 12: NHANES: statistical analysis",
+    "section": "Assessment",
+    "text": "Assessment\nE12; milestone 3."
+  },
+  {
+    "objectID": "lectures/module-12.html#lecture-notes",
+    "href": "lectures/module-12.html#lecture-notes",
+    "title": "Module 12: NHANES: statistical analysis",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-12.html#sas-demonstration",
+    "href": "lectures/module-12.html#sas-demonstration",
+    "title": "Module 12: NHANES: statistical analysis",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-12.html#practice",
+    "href": "lectures/module-12.html#practice",
+    "title": "Module 12: NHANES: statistical analysis",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "lectures/module-14.html",
+    "href": "lectures/module-14.html",
+    "title": "Module 14: Data visualization",
+    "section": "",
+    "text": "Create and refine bar charts, histograms, box plots and scatterplots using PROC SGPLOT."
+  },
+  {
+    "objectID": "lectures/module-14.html#learning-objectives",
+    "href": "lectures/module-14.html#learning-objectives",
+    "title": "Module 14: Data visualization",
+    "section": "",
+    "text": "Create and refine bar charts, histograms, box plots and scatterplots using PROC SGPLOT."
+  },
+  {
+    "objectID": "lectures/module-14.html#resources",
+    "href": "lectures/module-14.html#resources",
+    "title": "Module 14: Data visualization",
+    "section": "Resources",
+    "text": "Resources\nChapter 8."
+  },
+  {
+    "objectID": "lectures/module-14.html#assessment",
+    "href": "lectures/module-14.html#assessment",
+    "title": "Module 14: Data visualization",
+    "section": "Assessment",
+    "text": "Assessment\nE14; milestone 4."
+  },
+  {
+    "objectID": "lectures/module-14.html#lecture-notes",
+    "href": "lectures/module-14.html#lecture-notes",
+    "title": "Module 14: Data visualization",
+    "section": "Lecture notes",
+    "text": "Lecture notes\nTo be developed."
+  },
+  {
+    "objectID": "lectures/module-14.html#sas-demonstration",
+    "href": "lectures/module-14.html#sas-demonstration",
+    "title": "Module 14: Data visualization",
+    "section": "SAS demonstration",
+    "text": "SAS demonstration\nCode examples to be added."
+  },
+  {
+    "objectID": "lectures/module-14.html#practice",
+    "href": "lectures/module-14.html#practice",
+    "title": "Module 14: Data visualization",
+    "section": "Practice",
+    "text": "Practice\nGuided exercises to be added. Submit graded work through Brightspace."
+  },
+  {
+    "objectID": "project/index.html",
+    "href": "project/index.html",
+    "title": "Final project: Public health data brief",
+    "section": "",
+    "text": "NHANES is the proposed primary dataset because it supports realistic data integration, variable coding, descriptive analysis and public health communication. The instructor will designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved question, define the analytic population, and justify their methods.\n\n\n\n\n\n\n\n\nMilestone\nDue module\nWeight\n\n\n\n\n1. Research question, data sources, preliminary codebook\n10\n5%\n\n\n2. Merged and cleaned analytic dataset, exclusions, updated codebook\n11\n5%\n\n\n3. Statistical analysis, preliminary tables, interpretation\n12\n5%\n\n\n4. Figures and draft findings, limitations\n14\n5%\n\n\nFinal data brief and reproducibility package\n15\n15%\n\n\n\n\nRequired final deliverables\nA 3–5 page PDF data brief including background, research question, methods, results, tables or figures, limitations, and public health implications; SAS program(s); SAS log(s); cleaned analytic dataset; and variable codebook. Code must reproduce the reported results.\n\n\nSurvey analysis and interpretation\nStudents will learn how sampling weights, strata and primary sampling units affect NHANES estimates and uncertainty. Population-level estimates must use appropriate survey procedures and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.\n\n\nProposed final submission rubric (15 course points)\n\n\n\nCriterion\nPoints\n\n\n\n\nResearch question and appropriate methods\n3\n\n\nData management and reproducible SAS code\n4\n\n\nStatistical accuracy and interpretation\n4\n\n\nTables, figures and communication\n3\n\n\nLimitations and documentation\n1\n\n\n\nMilestone-specific rubrics will be posted in Brightspace.\nSee the course syllabus for policies and grading."
+  },
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Course schedule",
+    "section": "",
+    "text": "Dates are TBD pending the official academic calendar. Each module includes one engagement activity.\n\n\n\nModule\nTopic\nAssessment\n\n\n\n\n01\nIntroduction to SAS\nE1; HW1.\n\n\n02\nImport and inspect data\nE2; HW2.\n\n\n03\nModify datasets\nE3; HW3.\n\n\n04\nCombine datasets\nE4; HW4.\n\n\n05\nReshape and export data\nE5; HW5.\n\n\n06\nData quality and cleaning\nE6; HW6.\n\n\n07\nDescriptive statistics and tables\nE7; HW7.\n\n\n08\nBasic statistical analysis\nE8; HW8.\n\n\n09\nDebugging and reproducibility\nE9; project preparation.\n\n\n10\nNHANES: data and question\nE10; milestone 1.\n\n\n11\nNHANES: analytic dataset\nE11; milestone 2.\n\n\n12\nNHANES: statistical analysis\nE12; milestone 3.\n\n\n13\nReporting and ODS\nE13.\n\n\n14\nData visualization\nE14; milestone 4.\n\n\n15\nCommunicating findings\nE15; final project."
+  }
+]

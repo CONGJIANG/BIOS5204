@@ -1,0 +1,10 @@
+/* Course palette, not an official university branding template. */
+:root { --course-blue: #082653; }
+.navbar { background-color: var(--course-blue); }
+.navbar .navbar-brand, .navbar .nav-link { color: #fff; }
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: #dce8ff; }
+h1, h2, h3 { color: var(--course-blue); font-weight: 600; }
+h2 { border-bottom: 1px solid #dce3eb; padding-bottom: .35rem; }
+body { line-height: 1.65; }
+.table { font-size: .93rem; }
+.table thead { background: #edf2f8; }
