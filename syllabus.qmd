@@ -171,7 +171,31 @@ All coursework must be submitted by the end of the semester unless otherwise aut
 
 ### Academic integrity and AI use
 
-All submitted work must reflect the student’s own understanding and comply with SUNY Downstate academic integrity requirements. The prior syllabus prohibits ChatGPT and other AI composition software. Pending approval of a revised policy, students should not use generative AI to produce submitted code, answers, interpretations, or reports. Any permitted use for learning or debugging, disclosure requirements, and assessment-specific restrictions will be clarified before the semester \[TBD\].
+All submitted work must reflect the student's own understanding and comply with SUNY Downstate's academic integrity requirements and the university's [Guidelines for Use of Artificial Intelligence (AI)](https://www.downstate.edu/education-training/student-affairs/student-policies/aiguidelines.html).
+
+This course encourages responsible, transparent, and critical use of artificial intelligence (AI) tools to support learning, rather than replace independent thinking, statistical reasoning, and problem-solving.
+
+**Permitted use.** Unless otherwise specified, students may use AI tools to clarify statistical and programming concepts, understand error messages, debug and improve their own code, explore alternative computational approaches, and improve the clarity of their writing.
+
+**Prohibited use.** Students may not use AI tools to generate complete assignment solutions, replace independent statistical reasoning, fabricate data, results, or references, or submit work that misrepresents their own knowledge and skills. Students must be able to independently explain all submitted code, analyses, and statistical interpretations.
+
+**Disclosure and documentation.** In accordance with SUNY Downstate's AI guidelines, students who use AI tools in completing coursework must include the following information with their submissions:
+
+- The name and URL of each AI tool used;
+- The date of access;
+- The original prompts or queries;
+- The corresponding AI-generated outputs;
+- A brief explanation of the purpose of AI use and how the outputs were critically evaluated and verified.
+
+Failure to disclose AI use as required constitutes a violation of academic integrity.
+
+**Student responsibility.** Students are fully responsible for the accuracy, validity, reproducibility, and integrity of all submitted work. AI-generated code and statistical interpretations must be critically reviewed, independently verified, and appropriately revised before being incorporated into an assignment.
+
+**Assessment-specific restrictions.** AI tools are not permitted during quizzes unless explicitly authorized by the instructor. Additional restrictions may apply to individual assignments and will be communicated in the corresponding instructions.
+
+**Data privacy and security.** Students must not upload confidential, identifiable, restricted, or otherwise protected data to external AI platforms. Students should use Downstate-issued accounts whenever possible and must comply with university policies regarding approved and prohibited AI tools, including the university's prohibition on DeepSeek.
+
+Violations of these requirements will be addressed in accordance with SUNY Downstate's academic integrity policies.
 
 SPH student handbook: https://www.downstate.edu/education-training/school-of-public-health/for-current-students/handbooks.html
 
