@@ -14,16 +14,19 @@ School of Public Health | Department of Epidemiology and Biostatistics
 [Download syllabus (PDF)](output/BIOS5204_Syllabus_2027.pdf) · [Download syllabus (Word)](output/BIOS5204_Syllabus_2027.docx)
 :::
 
-| Course information    | Details                                                    |
-|-----------------------|------------------------------------------------------------|
-| Course type / credits | Track core / 3 credits                                     |
-| CRN                   | 6160 \[confirm\]                                           |
-| Instruction           | Online asynchronous; Brightspace                           |
-| Course dates          | January 27, 2027 \[confirm\]; end date and breaks \[TBD\]  |
-| Instructional time    | 37.5 hours; 135 total estimated learning hours             |
-| Instructor            | Cong Jiang, PhD                                            |
-| Contact               | cong.jiang@downstate.edu                      |
+| Course information | Details |
+|--------------------|---------|
+| Course type / credits | Concentration core / 3 credits |
+| CRN | 6160 |
+| Instruction | Online asynchronous via Brightspace |
+| Course dates | January 19 – May 7, 2027 |
+| Spring recess | March 15–21, 2027 |
+| Instructional time | 37.5 hours; 135 total estimated learning hours |
+| Instructor | Cong Jiang, PhD |
+| Contact | cong.jiang@downstate.edu |
 | Office / office hours | PHAB 4-016; virtual by appointment |
+
+For important academic dates, holidays, and registration deadlines, please refer to the [SUNY Downstate School of Public Health Academic Calendar 2026–2027](https://www.downstate.edu/education-training/academic-calendars/_documents/2026_27_ph_academic_calendar.pdf).
 
 ## Course description
 
@@ -31,13 +34,13 @@ This applied course equips students with practical data management, statistical 
 
 ## Prerequisites and preparation
 
-BIOS 5200: Principles of Biostatistics; EPID 5200: Principles of Epidemiology (confirm current catalog requirements). Prior programming experience is helpful but is not assumed. Students without prior experience should anticipate additional practice time.
+BIOS 5200: Principles of Biostatistics; EPID 5200: Principles of Epidemiology. Prior programming experience is helpful but is not assumed. Students without prior experience should anticipate additional practice time.
 
 ## Course format
 
-This course allows you to complete all the learning activities online at your own pace before the deadlines. Please review the course schedule below for more details.
+This course is delivered entirely online in an asynchronous format. Students may complete learning activities at their own pace, provided that all posted deadlines are met.
 
-Each weekly module includes recorded instruction, readings, guided SAS demonstrations, hands-on practice, and a graded engagement activity. Materials and submission links will be provided through Brightspace. No required live class meetings are planned. Students are responsible for keeping up with weekly deadlines.
+Each module includes recorded instruction, readings, guided SAS demonstrations, hands-on practice, and a short graded quiz. Course materials and submission links will be provided through Brightspace. No required live class meetings are planned. Students are responsible for keeping up with the course schedule and meeting all deadlines.
 
 ## Competencies and learning objectives
 
@@ -50,19 +53,19 @@ objectives and assessments.
 The competency numbering follows the school's established 
 curriculum framework. For the complete list of competencies and 
 their curricular alignment, see the 
-[MPH Competencies](https://www01.downstate.edu/education-training/school-of-public-health/for-current-students/competencies-mph.html) 
+[MPH Competencies](https://www.downstate.edu/education-training/school-of-public-health/for-current-students/competencies-mph.html?utm_source=chatgpt.com) 
 and the 
 [CEPH Accreditation Self-Study (p. 171)](https://www.downstate.edu/education-training/school-of-public-health/_documents/cephselfstudyfinal.pdf#page=171).
 
 | Competency                                                                                                 | Learning objectives                                                                                                                                                       | Assessment                                                                |
 |------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| C3: Construct and manage datasets for cross-sectional and longitudinal studies using statistical software. | Import, inspect, recode, subset, merge, reshape and export data; document variable definitions and data provenance.                                                       | Homework 1–5; module activities; project milestones 1–2.                  |
-| C4: Analyze continuous and categorical data using advanced statistical methods.                            | Identify data quality issues; calculate descriptive statistics; perform and interpret basic tests and regression; debug SAS programs; apply introductory survey analysis. | Homework 6–8; module activities; project milestones 2–3 and final report. |
-| C5: Create data displays to communicate biostatistical analysis findings to diverse stakeholders.          | Create clear tables and figures; use ODS to export results; communicate findings, uncertainty and limitations to public health and lay audiences.                         | Module activities; project milestone 4 and final report.                  |
+| C3: Construct and manage datasets for cross-sectional and longitudinal studies using statistical software. | Import, inspect, recode, subset, merge, reshape and export data; document variable definitions and data provenance.                                                       | Homework 1–6; quizzes; project milestones 1–2.                  |
+| C4: Analyze continuous and categorical data using advanced statistical methods.                            | Identify data quality issues; calculate descriptive statistics; perform and interpret basic tests and regression; debug SAS programs; apply introductory survey analysis. | Homework 7–8; quizzes; project milestones 2–3 and final report. |
+| C5: Create data displays to communicate biostatistical analysis findings to diverse stakeholders.          | Create clear tables and figures; use ODS to export results; communicate findings, uncertainty and limitations to public health and lay audiences.                         | Quizzes; project milestone 4 and final report.                  |
 
-## Required materials and technology
+## Materials and technology
 
-Delwiche, L. D., & Slaughter, S. J. (2019). The Little SAS Book: A Primer (6th ed.). SAS Institute. ISBN 978-1642956160. Required text retained from the previous syllabus \[confirm availability and requirement\].
+Delwiche, L. D., & Slaughter, S. J. (2019). The Little SAS Book: A Primer (6th ed.). SAS Institute. ISBN 978-1642956160. 
 
 SAS OnDemand for Academics / SAS Studio: https://www.sas.com/en_us/software/on-demand-for-academics.html
 
@@ -70,24 +73,30 @@ Brightspace, a laptop or desktop computer, reliable internet access, and softwar
 
 NHANES documentation and data: https://www.cdc.gov/nchs/nhanes/about/
 
-SUNY online learning support: https://online.suny.edu/help/ (current contact details and hours to be confirmed).
+SUNY online learning support: https://online.suny.edu/help/.
 
 ## Evaluation and grading
 
-| Assessment              | Weight | Description                                        |
-|-------------------------|--------|----------------------------------------------------|
-| Homework                | 50%    | 8 assignments, 6.25% each                          |
-| Quizzes | 15%    | 15 module activities, 1% each                      |
-| Final project           | 35%    | 4 milestones (20%) and final submission (15%)      |
-| Total                   | 100%   | No separate scheduled exam in this proposed design |
+| Assessment | Weight | Description |
+|---|---:|---|
+| Homework | 50% | 8 assignments, 6.25% each |
+| Weekly quizzes | 15% | 15 quizzes, 1% each |
+| Final project | 35% | 4 milestones (20%) and final submission (15%) |
+| **Total** | **100%** | |
+
+There are no separately scheduled midterm or final examinations.
 
 ### Homework (50%)
 
 Assignments require students to write and run SAS code, inspect logs, check results, and explain findings. Submit the requested code, output, and written answers through Brightspace. Assignments will be graded for correctness, appropriate methods, reproducibility, and interpretation. Detailed instructions and rubrics will accompany each assignment.
 
-### Participation and quizzes (15%)
+### Weekly quizzes (15%)
 
-Each module includes one graded engagement activity, such as a short quiz, coding exercise, or substantive discussion post. Each activity is worth 1% of the course grade. Completion criteria will be stated in Brightspace. Logging in alone does not constitute participation.
+Each module includes a short graded quiz designed to reinforce key concepts, assess understanding of statistical programming, and encourage consistent engagement with course materials.
+
+There are 15 quizzes throughout the semester, each worth 1% of the final course grade. Quizzes may include multiple-choice questions, conceptual questions, code interpretation, and short programming exercises.
+
+All quizzes must be completed independently through Brightspace by the posted deadlines. **The use of AI tools is strictly prohibited when completing quizzes.** See the [Academic integrity and AI use](#academic-integrity-and-ai-use) section below for further details.
 
 ### Final project (35%)
 
@@ -100,12 +109,11 @@ Letter grades will be assigned according to this table:
 |--------|---------|---------|---------|---------|---------|---------|------|
 | 96–100 | 90–95   | 85–89   | 80–84   | 75–79   | 70–74   | 60–69   | 0–59 |
 
-Grade Pleading will not be entertained. The outcome of your grade is completely in your hands. You
-are advised to schedule your workload and study time from the beginning using a calendar to ensure
-that you stay on top of activities and due dates. Deadline extensions will only be given when an unusual
-circumstance is discussed well before the deadline (except, of course, for a sudden illness or other
-documented event). An “Incomplete” grade can be given only for truly extraordinary circumstances as
-per SUNY Downstate guidelines.
+**Grade review and academic responsibility.** Grades are determined by demonstrated academic performance and the grading criteria outlined in this syllabus. Requests for additional points or grade adjustments without academic justification will not be considered. Students who believe a grading error has occurred should contact the instructor with a clear explanation of their concern.
+
+Students are expected to manage their time effectively, plan their workload throughout the semester, and meet all posted deadlines. Requests for extensions will be handled in accordance with the [Submission and late work](#submission-and-late-work) policy below.
+
+An Incomplete (I) grade may be granted only under extraordinary circumstances and in accordance with SUNY Downstate policies.
 
 ### Estimated time commitment
 
@@ -131,7 +139,7 @@ A 3–5 page PDF data brief including background, research question, methods, re
 
 Students will learn how sampling weights, strata and primary sampling units affect NHANES estimates and uncertainty. Population-level estimates must use appropriate survey procedures and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
 
-### Proposed final submission rubric (15 course points)
+### Final submission rubric (15 course points)
 
 | Criterion                                 | Points |
 |-------------------------------------------|--------|
@@ -147,7 +155,13 @@ Milestone-specific rubrics will be posted in Brightspace.
 
 ### Attendance and engagement
 
-Students are expected to participate in every weekly module, check Brightspace regularly, and complete required activities on time. The Spring 2026 syllabus specifies an 85% attendance requirement; the applicable asynchronous attendance definition, absence threshold, exceptions, and consequences must be confirmed with the School of Public Health before this draft is issued.
+Although this course is delivered asynchronously, regular and active engagement is expected throughout the semester.
+
+Students are expected to review course materials, complete module activities, check Brightspace regularly, and submit assignments and quizzes by the posted deadlines.
+
+Attendance and engagement will be monitored through the completion of quizzes, homework assignments, and other required academic activities. Logging into Brightspace alone does not constitute attendance.
+
+Students who experience difficulties keeping up with coursework are encouraged to contact the instructor as early as possible.
 
 ### Submission and late work
 
@@ -173,11 +187,11 @@ All coursework must be submitted by the end of the semester unless otherwise aut
 
 All submitted work must reflect the student's own understanding and comply with SUNY Downstate's academic integrity requirements and the university's [Guidelines for Use of Artificial Intelligence (AI)](https://www.downstate.edu/education-training/student-affairs/student-policies/aiguidelines.html).
 
-This course encourages responsible, transparent, and critical use of artificial intelligence (AI) tools to support learning, rather than replace independent thinking, statistical reasoning, and problem-solving.
+This course encourages responsible, transparent, and critical use of AI tools to support learning, rather than replace independent thinking, statistical reasoning, and problem-solving.
 
 **Permitted use.** Unless otherwise specified, students may use AI tools to clarify statistical and programming concepts, understand error messages, debug and improve their own code, explore alternative computational approaches, and improve the clarity of their writing.
 
-**Prohibited use.** Students may not use AI tools to generate complete assignment solutions, replace independent statistical reasoning, fabricate data, results, or references, or submit work that misrepresents their own knowledge and skills. Students must be able to independently explain all submitted code, analyses, and statistical interpretations.
+**Prohibited use.** Students may not use AI tools to generate complete assignment solutions, replace independent statistical reasoning, fabricate data, results, or references, or submit work that misrepresents their own knowledge and skills. **Students must be able to independently explain all submitted code, analyses, and statistical interpretations.**
 
 **Disclosure and documentation.** In accordance with SUNY Downstate's AI guidelines, students who use AI tools in completing coursework must include the following information with their submissions:
 
@@ -191,7 +205,7 @@ Failure to disclose AI use as required constitutes a violation of academic integ
 
 **Student responsibility.** Students are fully responsible for the accuracy, validity, reproducibility, and integrity of all submitted work. AI-generated code and statistical interpretations must be critically reviewed, independently verified, and appropriately revised before being incorporated into an assignment.
 
-**Assessment-specific restrictions.** AI tools are not permitted during quizzes unless explicitly authorized by the instructor. Additional restrictions may apply to individual assignments and will be communicated in the corresponding instructions.
+**Assessment-specific restrictions.** The use of AI tools is strictly prohibited when completing quizzes. Additional restrictions on AI use may apply to individual homework assignments or project components and will be communicated in the corresponding instructions.
 
 **Data privacy and security.** Students must not upload confidential, identifiable, restricted, or otherwise protected data to external AI platforms. Students should use Downstate-issued accounts whenever possible and must comply with university policies regarding approved and prohibited AI tools, including the university's prohibition on DeepSeek.
 
@@ -209,65 +223,67 @@ Use university email or the designated Brightspace discussion forum for question
 
 SUNY Downstate is committed to making reasonable accommodations in its academic programs, thus insuring maximum participation by all students with disabilities. Every attempt will be made to accommodate qualified students with disabilities. It is required that you contact the Office of Student Affairs to request accommodations. The Office of Student Affairs coordinates arrangements for students with disabilities. Please note that services are confidential, may take time to put into place and are not retroactive.
 
-Email: studentaffairs@downstate.edu; Location: BSB 1-114; Phone: (718) 270-2187. [Confirm current contact information and policy wording.]
+Email: studentaffairs@downstate.edu; Location: BSB 1-114; Phone: (718) 270-2187. 
 
 ### Student wellness
 
-Students are encouraged to seek support early. Student counseling: (718) 270-1408; https://www.downstate.edu/education-training/student-services/student-counseling/index.html. Academic support: https://www.downstate.edu/education-training/student-services/academic-services/index.html. [Confirm current resources.]
+Students are encouraged to seek support early. Student counseling: counseling@downstate.edu; Phone: (718) 270-1408; 
+web: https://www.downstate.edu/education-training/student-services/student-counseling/index.html. 
+Academic support: https://www.downstate.edu/education-training/student-services/academic-services/index.html. 
 
 The instructor may adjust the schedule or course materials when necessary and will communicate changes in writing through Brightspace, consistent with university policy.
 
 ## Tentative course schedule \| Modules 1–8
 
-Modules are instructional units, not confirmed calendar weeks. Release dates, holidays, spring recess, and final deadlines will be mapped to the official Spring 2027 academic calendar before publication. Each module includes one graded engagement activity (E).
+Modules are instructional units, not confirmed calendar weeks. Release dates, holidays, spring recess, and final deadlines will be mapped to the official Spring 2027 academic calendar before publication. The course is organized into 15 instructional modules. Each module includes one graded quiz. Specific release dates and submission deadlines will be posted in Brightspace.
 
 ### 01 Introduction to SAS
 
 Set up SAS Studio; understand DATA and PROC steps; run a program and inspect its log.
 
-Resources: Chapter 1. \| Assessment: E1; HW1.
+Resources: Chapter 1. \| Assessment: Quiz 1; HW1.
 
 ### 02 Import and inspect data
 
 Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values.
 
-Resources: Chapter 2. \| Assessment: E2; HW2.
+Resources: Chapter 2. \| Assessment: Quiz 2; HW2.
 
 ### 03 Modify datasets
 
 Create and recode variables; apply arithmetic, character and date functions; use conditional logic.
 
-Resources: Chapter 3. \| Assessment: E3; HW3.
+Resources: Chapter 3. \| Assessment: Quiz 3; HW3.
 
 ### 04 Combine datasets
 
 Append and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins.
 
-Resources: Chapter 6. \| Assessment: E4; HW4.
+Resources: Chapter 6. \| Assessment: Quiz 4; HW4.
 
 ### 05 Reshape and export data
 
 Convert between long and wide formats; use PROC TRANSPOSE and export procedures.
 
-Resources: Chapter 10. \| Assessment: E5; HW5.
+Resources: Chapter 10. \| Assessment: Quiz 5; HW5.
 
 ### 06 Data quality and cleaning
 
 Identify missingness, implausible values and duplicates; subset and sort records; document cleaning decisions.
 
-Resources: Chapter 4; instructor notes. \| Assessment: E6; HW6.
+Resources: Chapter 4; instructor notes. \| Assessment: Quiz 6; HW6.
 
 ### 07 Descriptive statistics and tables
 
 Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables.
 
-Resources: Chapter 9; instructor notes. \| Assessment: E7; HW7.
+Resources: Chapter 9; instructor notes. \| Assessment: Quiz 7; HW7.
 
 ### 08 Basic statistical analysis
 
 Apply selected tests, correlation and introductory regression; interpret estimates and uncertainty.
 
-Resources: Instructor notes; BIOS 5200 review. \| Assessment: E8; HW8.
+Resources: Instructor notes; BIOS 5200 review. \| Assessment: Quiz 8; HW8.
 
 ## Tentative course schedule \| Modules 9–15
 
@@ -275,42 +291,42 @@ Resources: Instructor notes; BIOS 5200 review. \| Assessment: E8; HW8.
 
 Interpret errors and warnings; validate outputs; organize scripts and document analysis decisions.
 
-Resources: Chapter 11. \| Assessment: E9; project preparation.
+Resources: Chapter 11. \| Assessment: Quiz 9; project preparation.
 
 ### 10 NHANES: data and question
 
 Identify survey components and documentation; import selected files; define a question and codebook.
 
-Resources: CDC NHANES documentation. \| Assessment: E10; milestone 1.
+Resources: CDC NHANES documentation. \| Assessment: Quiz 10; milestone 1.
 
 ### 11 NHANES: analytic dataset
 
 Merge component files; define eligibility; recode variables; document exclusions and missingness.
 
-Resources: CDC NHANES documentation. \| Assessment: E11; milestone 2.
+Resources: CDC NHANES documentation. \| Assessment: Quiz 11; milestone 2.
 
 ### 12 NHANES: statistical analysis
 
 Introduce weights, strata and clusters; use appropriate survey procedures; interpret preliminary findings.
 
-Resources: CDC tutorials; instructor notes. \| Assessment: E12; milestone 3.
+Resources: CDC tutorials; instructor notes. \| Assessment: Quiz 12; milestone 3.
 
 ### 13 Reporting and ODS
 
 Customize output; export tables; create datasets from procedure output; improve reproducibility.
 
-Resources: Chapter 5. \| Assessment: E13.
+Resources: Chapter 5. \| Assessment: Quiz 13.
 
 ### 14 Data visualization
 
 Create and refine bar charts, histograms, box plots and scatterplots using PROC SGPLOT.
 
-Resources: Chapter 8. \| Assessment: E14; milestone 4.
+Resources: Chapter 8. \| Assessment: Quiz 14; milestone 4.
 
 ### 15 Communicating findings
 
 Explain findings to professional and lay audiences; discuss uncertainty and limitations; finalize data brief.
 
-Resources: Instructor readings. \| Assessment: E15; final project.
+Resources: Instructor readings. \| Assessment: Quiz 15; final project.
 
 All textbook chapter references are provisional and should be checked against the selected edition. Additional datasets, examples, videos and readings will be posted in Brightspace.

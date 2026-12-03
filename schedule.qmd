@@ -2,22 +2,45 @@
 title: "Course schedule"
 ---
 
-Dates are TBD pending the official academic calendar. Each module includes one engagement activity.
+The course is organized into 15 instructional modules. Each module
+includes one graded quiz. All assignments and quizzes must be submitted
+through Brightspace by the posted deadlines.
 
-| Module | Topic | Assessment |
-|---|---|---|
-| 01 | [Introduction to SAS](lectures/module-01.qmd) | E1; HW1. |
-| 02 | [Import and inspect data](lectures/module-02.qmd) | E2; HW2. |
-| 03 | [Modify datasets](lectures/module-03.qmd) | E3; HW3. |
-| 04 | [Combine datasets](lectures/module-04.qmd) | E4; HW4. |
-| 05 | [Reshape and export data](lectures/module-05.qmd) | E5; HW5. |
-| 06 | [Data quality and cleaning](lectures/module-06.qmd) | E6; HW6. |
-| 07 | [Descriptive statistics and tables](lectures/module-07.qmd) | E7; HW7. |
-| 08 | [Basic statistical analysis](lectures/module-08.qmd) | E8; HW8. |
-| 09 | [Debugging and reproducibility](lectures/module-09.qmd) | E9; project preparation. |
-| 10 | [NHANES: data and question](lectures/module-10.qmd) | E10; milestone 1. |
-| 11 | [NHANES: analytic dataset](lectures/module-11.qmd) | E11; milestone 2. |
-| 12 | [NHANES: statistical analysis](lectures/module-12.qmd) | E12; milestone 3. |
-| 13 | [Reporting and ODS](lectures/module-13.qmd) | E13. |
-| 14 | [Data visualization](lectures/module-14.qmd) | E14; milestone 4. |
-| 15 | [Communicating findings](lectures/module-15.qmd) | E15; final project. |
+The schedule follows the
+[SUNY Downstate School of Public Health Academic Calendar 2026–2027](https://www.downstate.edu/education-training/academic-calendars/_documents/2026_27_ph_academic_calendar.pdf)
+and is subject to change.
+
+| Module | Dates | Topic | Assessment |
+|:------:|:------|:------|:-----------|
+| 01 | Jan 19–24 | [Introduction to SAS](lectures/module-01.qmd) | Quiz 1; HW1 |
+| 02 | Jan 25–31 | [Import and inspect data](lectures/module-02.qmd) | Quiz 2; HW2 |
+| 03 | Feb 1–7 | [Modify datasets](lectures/module-03.qmd) | Quiz 3; HW3 |
+| 04 | Feb 8–14 | [Combine datasets](lectures/module-04.qmd) | Quiz 4; HW4 |
+| 05 | Feb 15–21 | [Reshape and export data](lectures/module-05.qmd) | Quiz 5; HW5 |
+| 06 | Feb 22–28 | [Data quality and cleaning](lectures/module-06.qmd) | Quiz 6; HW6 |
+| 07 | Mar 1–7 | [Descriptive statistics and tables](lectures/module-07.qmd) | Quiz 7; HW7 |
+| 08 | Mar 8–14 | [Basic statistical analysis](lectures/module-08.qmd) | Quiz 8; HW8 |
+| — | Mar 15–21 | **Spring recess** | No assignments due |
+| 09 | Mar 22–28 | [Debugging and reproducibility](lectures/module-09.qmd) | Quiz 9; Project preparation |
+| 10 | Mar 29–Apr 4 | [NHANES: data and question](lectures/module-10.qmd) | Quiz 10; Milestone 1 |
+| 11 | Apr 5–11 | [NHANES: analytic dataset](lectures/module-11.qmd) | Quiz 11; Milestone 2 |
+| 12 | Apr 12–18 | [NHANES: statistical analysis](lectures/module-12.qmd) | Quiz 12; Milestone 3 |
+| 13 | Apr 19–25 | [Reporting and ODS](lectures/module-13.qmd) | Quiz 13 |
+| 14 | Apr 26–30 | [Data visualization](lectures/module-14.qmd) | Quiz 14; Milestone 4 |
+| 15 | May 3–7 | [Communicating findings](lectures/module-15.qmd) | Quiz 15; Final project |
+
+## Important dates
+
+- **January 19:** First day of classes
+- **January 27:** End of add/drop period
+- **February 15:** Presidents' Day
+- **March 15–21:** Spring recess
+- **March 22:** Classes resume
+- **April 30:** Last day of classes
+- **May 3–7:** Final examination period
+
+There are no separately scheduled midterm or final examinations
+in this course. The final project will be completed during the
+final examination period.
+
+Specific submission deadlines will be posted in Brightspace.

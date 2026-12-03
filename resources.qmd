@@ -10,4 +10,4 @@ title: "Resources"
 
 ## Textbook
 
-Delwiche and Slaughter (2019). *The Little SAS Book: A Primer*, sixth edition. Requirement pending confirmation.
+Delwiche and Slaughter (2019). *The Little SAS Book: A Primer*, sixth edition. SAS Institute.
