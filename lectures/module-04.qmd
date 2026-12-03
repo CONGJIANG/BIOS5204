@@ -1,24 +1,24 @@
 ---
-title: "Module 04: Combine datasets"
+title: "Module 04: Data Transformation with dplyr"
 ---
 
 ## Learning objectives
 
-Append and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins.
+Select, filter, arrange and mutate records; use pipes, grouped summaries and conditional recoding.
 
 ## Resources
 
-Chapter 6.
+R4DS: Data transformation. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E4; HW4.
+Quiz 4; HW3.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

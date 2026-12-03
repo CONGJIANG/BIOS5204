@@ -1,12 +1,12 @@
 ---
-title: "Homework 2: Import and inspect data"
+title: "Homework 2: Project Workflow and Data Import"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 03 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values.
+Organize an R project; use relative paths; import CSV, Excel and NHANES XPT files; inspect variable types and metadata.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

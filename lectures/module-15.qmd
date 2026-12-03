@@ -1,24 +1,24 @@
 ---
-title: "Module 15: Communicating findings"
+title: "Module 15: Final Project Integration"
 ---
 
 ## Learning objectives
 
-Explain findings to professional and lay audiences; discuss uncertainty and limitations; finalize data brief.
+Validate the complete workflow; interpret findings and uncertainty; finalize the public health data brief and reproducibility package.
 
 ## Resources
 
-Instructor readings.
+Instructor notes; project rubric. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E15; final project.
+Quiz 15; Final project.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

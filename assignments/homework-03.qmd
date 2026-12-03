@@ -1,12 +1,12 @@
 ---
-title: "Homework 3: Modify datasets"
+title: "Homework 3: Data Transformation with dplyr"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 04 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Create and recode variables; apply arithmetic, character and date functions; use conditional logic.
+Select, filter, arrange and mutate records; use pipes, grouped summaries and conditional recoding.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Create and recode variables; apply arithmetic, character and date functions; use
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

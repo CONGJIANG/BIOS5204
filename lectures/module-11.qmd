@@ -1,24 +1,24 @@
 ---
-title: "Module 11: NHANES: analytic dataset"
+title: "Module 11: Statistical Inference in R"
 ---
 
 ## Learning objectives
 
-Merge component files; define eligibility; recode variables; document exclusions and missingness.
+Apply selected confidence intervals, t-tests, chi-square tests and correlation; interpret uncertainty; prepare and validate the project analytic dataset.
 
 ## Resources
 
-CDC NHANES documentation.
+BIOS 5200 review; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E11; milestone 2.
+Quiz 11; Milestone 2.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

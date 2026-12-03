@@ -1,24 +1,24 @@
 ---
-title: "Module 08: Basic statistical analysis"
+title: "Module 08: Writing Functions and Debugging"
 ---
 
 ## Learning objectives
 
-Apply selected tests, correlation and introductory regression; interpret estimates and uncertainty.
+Write simple functions; use conditionals and basic iteration; diagnose errors and warnings; test outputs.
 
 ## Resources
 
-Instructor notes; BIOS 5200 review.
+R4DS: Functions; Iteration; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E8; HW8.
+Quiz 8.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

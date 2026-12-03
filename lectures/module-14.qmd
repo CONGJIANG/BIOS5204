@@ -1,24 +1,24 @@
 ---
-title: "Module 14: Data visualization"
+title: "Module 14: Reproducibility and Reporting"
 ---
 
 ## Learning objectives
 
-Create and refine bar charts, histograms, box plots and scatterplots using PROC SGPLOT.
+Run scripts from a clean session; organize tables and figures; use an optional basic Quarto template; communicate findings and limitations.
 
 ## Resources
 
-Chapter 8.
+R4DS: Quarto; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E14; milestone 4.
+Quiz 14; Milestone 4.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

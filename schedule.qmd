@@ -12,22 +12,22 @@ and is subject to change.
 
 | Module | Dates | Topic | Assessment |
 |:------:|:------|:------|:-----------|
-| 01 | Jan 19–24 | [Introduction to SAS](lectures/module-01.qmd) | Quiz 1; HW1 |
-| 02 | Jan 25–31 | [Import and inspect data](lectures/module-02.qmd) | Quiz 2; HW2 |
-| 03 | Feb 1–7 | [Modify datasets](lectures/module-03.qmd) | Quiz 3; HW3 |
-| 04 | Feb 8–14 | [Combine datasets](lectures/module-04.qmd) | Quiz 4; HW4 |
-| 05 | Feb 15–21 | [Reshape and export data](lectures/module-05.qmd) | Quiz 5; HW5 |
-| 06 | Feb 22–28 | [Data quality and cleaning](lectures/module-06.qmd) | Quiz 6; HW6 |
-| 07 | Mar 1–7 | [Descriptive statistics and tables](lectures/module-07.qmd) | Quiz 7; HW7 |
-| 08 | Mar 8–14 | [Basic statistical analysis](lectures/module-08.qmd) | Quiz 8; HW8 |
+| 01 | Jan 19–24 | [Introduction to R and RStudio](lectures/module-01.qmd) | Quiz 1 |
+| 02 | Jan 25–31 | [R Programming Fundamentals](lectures/module-02.qmd) | Quiz 2; HW1 |
+| 03 | Feb 1–7 | [Project Workflow and Data Import](lectures/module-03.qmd) | Quiz 3; HW2 |
+| 04 | Feb 8–14 | [Data Transformation with dplyr](lectures/module-04.qmd) | Quiz 4; HW3 |
+| 05 | Feb 15–21 | [Data Cleaning and Validation](lectures/module-05.qmd) | Quiz 5; HW4 |
+| 06 | Feb 22–28 | [Working with Text, Factors, and Dates](lectures/module-06.qmd) | Quiz 6; HW5 |
+| 07 | Mar 1–7 | [Combining and Reshaping Data](lectures/module-07.qmd) | Quiz 7; HW6 |
+| 08 | Mar 8–14 | [Writing Functions and Debugging](lectures/module-08.qmd) | Quiz 8 |
 | — | Mar 15–21 | **Spring recess** | No assignments due |
-| 09 | Mar 22–28 | [Debugging and reproducibility](lectures/module-09.qmd) | Quiz 9; Project preparation |
-| 10 | Mar 29–Apr 4 | [NHANES: data and question](lectures/module-10.qmd) | Quiz 10; Milestone 1 |
-| 11 | Apr 5–11 | [NHANES: analytic dataset](lectures/module-11.qmd) | Quiz 11; Milestone 2 |
-| 12 | Apr 12–18 | [NHANES: statistical analysis](lectures/module-12.qmd) | Quiz 12; Milestone 3 |
-| 13 | Apr 19–25 | [Reporting and ODS](lectures/module-13.qmd) | Quiz 13 |
-| 14 | Apr 26–30 | [Data visualization](lectures/module-14.qmd) | Quiz 14; Milestone 4 |
-| 15 | May 3–7 | [Communicating findings](lectures/module-15.qmd) | Quiz 15; Final project |
+| 09 | Mar 22–28 | [Exploratory Data Analysis and Visualization](lectures/module-09.qmd) | Quiz 9; Project preparation |
+| 10 | Mar 29–Apr 4 | [Descriptive Statistics and Summary Tables](lectures/module-10.qmd) | Quiz 10; HW7; Milestone 1 |
+| 11 | Apr 5–11 | [Statistical Inference in R](lectures/module-11.qmd) | Quiz 11; Milestone 2 |
+| 12 | Apr 12–18 | [Working with Regression Models](lectures/module-12.qmd) | Quiz 12; HW8; Milestone 3 |
+| 13 | Apr 19–25 | [Applied Public Health Data Analysis](lectures/module-13.qmd) | Quiz 13 |
+| 14 | Apr 26–30 | [Reproducibility and Reporting](lectures/module-14.qmd) | Quiz 14; Milestone 4 |
+| 15 | May 3–7 | [Final Project Integration](lectures/module-15.qmd) | Quiz 15; Final project |
 
 ## Important dates
 

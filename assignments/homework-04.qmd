@@ -1,12 +1,12 @@
 ---
-title: "Homework 4: Combine datasets"
+title: "Homework 4: Data Cleaning and Validation"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 05 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Append and merge datasets; check keys, duplicates and unmatched records; introduce PROC SQL joins.
+Identify missing and implausible values, duplicates and inconsistent coding; validate and document cleaning decisions.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Append and merge datasets; check keys, duplicates and unmatched records; introdu
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

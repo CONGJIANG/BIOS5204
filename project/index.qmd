@@ -15,18 +15,18 @@ NHANES is the proposed primary dataset because it supports realistic data integr
 
 ### Required final deliverables
 
-A 3–5 page PDF data brief including background, research question, methods, results, tables or figures, limitations, and public health implications; SAS program(s); SAS log(s); cleaned analytic dataset; and variable codebook. Code must reproduce the reported results.
+A 3–5 page PDF data brief including background, research question, methods, results, tables or figures, limitations, and public health implications; R scripts (or executable Quarto source); cleaned analytic dataset; variable codebook; and a short README describing how to rerun the analysis, including required packages. Code must reproduce the reported results.
 
 ### Survey analysis and interpretation
 
-Students will learn how sampling weights, strata and primary sampling units affect NHANES estimates and uncertainty. Population-level estimates must use appropriate survey procedures and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
+An introductory survey-analysis template will be provided in Module 12, followed by additional practice in Module 13. Students will learn how sampling weights, strata and primary sampling units affect NHANES estimates and uncertainty. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
 
 ### Proposed final submission rubric (15 course points)
 
 | Criterion                                 | Points |
 |-------------------------------------------|--------|
 | Research question and appropriate methods | 3      |
-| Data management and reproducible SAS code | 4      |
+| Data management and reproducible R code | 4      |
 | Statistical accuracy and interpretation   | 4      |
 | Tables, figures and communication         | 3      |
 | Limitations and documentation             | 1      |

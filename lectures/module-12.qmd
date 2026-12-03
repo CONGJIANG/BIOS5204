@@ -1,24 +1,24 @@
 ---
-title: "Module 12: NHANES: statistical analysis"
+title: "Module 12: Working with Regression Models"
 ---
 
 ## Learning objectives
 
-Introduce weights, strata and clusters; use appropriate survey procedures; interpret preliminary findings.
+Fit and interpret lm and glm models; extract estimates and confidence intervals with broom; introduce NHANES survey design and use a provided weighted-analysis template for the project.
 
 ## Resources
 
-CDC tutorials; instructor notes.
+BIOS 5200 review; broom documentation; CDC NHANES tutorials. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E12; milestone 3.
+Quiz 12; HW8; Milestone 3.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

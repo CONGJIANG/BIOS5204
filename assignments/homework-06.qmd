@@ -1,12 +1,12 @@
 ---
-title: "Homework 6: Data quality and cleaning"
+title: "Homework 6: Combining and Reshaping Data"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 07 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Identify missingness, implausible values and duplicates; subset and sort records; document cleaning decisions.
+Check keys and join cardinality; bind and join datasets; reshape long and wide data; export results.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Identify missingness, implausible values and duplicates; subset and sort records
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

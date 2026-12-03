@@ -1,24 +1,24 @@
 ---
-title: "Module 13: Reporting and ODS"
+title: "Module 13: Applied Public Health Data Analysis"
 ---
 
 ## Learning objectives
 
-Customize output; export tables; create datasets from procedure output; improve reproducibility.
+Review analytic populations, weights, strata and clusters; check survey-weighted results using survey; distinguish sample descriptions from population estimates.
 
 ## Resources
 
-Chapter 5.
+CDC NHANES tutorials; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E13.
+Quiz 13.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

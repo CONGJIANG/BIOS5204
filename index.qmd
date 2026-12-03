@@ -5,7 +5,9 @@ subtitle: "BIOS 5204 · Spring 2027"
 
 **Cong Jiang, PhD | SUNY Downstate School of Public Health**
 
-Learn practical statistical programming, data management, analysis and communication using SAS and public health data.
+Learn practical statistical programming, data management, analysis and communication using R and public health data.
+
+*Statistical Programming and Analytic Workflows in R*
 
 ::: {.callout-note}
 ## Course site under development

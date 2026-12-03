@@ -4,11 +4,11 @@ title: "Homework"
 
 Eight assignments, each worth 6.25% of the course grade. Detailed prompts, rubrics and deadlines will be posted in Brightspace.
 
-- [Homework 1 — Introduction to SAS](homework-01.qmd)
-- [Homework 2 — Import and inspect data](homework-02.qmd)
-- [Homework 3 — Modify datasets](homework-03.qmd)
-- [Homework 4 — Combine datasets](homework-04.qmd)
-- [Homework 5 — Reshape and export data](homework-05.qmd)
-- [Homework 6 — Data quality and cleaning](homework-06.qmd)
-- [Homework 7 — Descriptive statistics and tables](homework-07.qmd)
-- [Homework 8 — Basic statistical analysis](homework-08.qmd)
+- [Homework 1 — R Programming Fundamentals](homework-01.qmd) (Module 02)
+- [Homework 2 — Project Workflow and Data Import](homework-02.qmd) (Module 03)
+- [Homework 3 — Data Transformation with dplyr](homework-03.qmd) (Module 04)
+- [Homework 4 — Data Cleaning and Validation](homework-04.qmd) (Module 05)
+- [Homework 5 — Working with Text, Factors, and Dates](homework-05.qmd) (Module 06)
+- [Homework 6 — Combining and Reshaping Data](homework-06.qmd) (Module 07)
+- [Homework 7 — Descriptive Statistics and Summary Tables](homework-07.qmd) (Module 10)
+- [Homework 8 — Working with Regression Models](homework-08.qmd) (Module 12)

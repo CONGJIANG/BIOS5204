@@ -1,24 +1,24 @@
 ---
-title: "Module 07: Descriptive statistics and tables"
+title: "Module 07: Combining and Reshaping Data"
 ---
 
 ## Learning objectives
 
-Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables.
+Check keys and join cardinality; bind and join datasets; reshape long and wide data; export results.
 
 ## Resources
 
-Chapter 9; instructor notes.
+R4DS: Joins; Data tidying. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E7; HW7.
+Quiz 7; HW6.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

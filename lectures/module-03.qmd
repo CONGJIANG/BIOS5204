@@ -1,24 +1,24 @@
 ---
-title: "Module 03: Modify datasets"
+title: "Module 03: Project Workflow and Data Import"
 ---
 
 ## Learning objectives
 
-Create and recode variables; apply arithmetic, character and date functions; use conditional logic.
+Organize an R project; use relative paths; import CSV, Excel and NHANES XPT files; inspect variable types and metadata.
 
 ## Resources
 
-Chapter 3.
+R4DS: Data import; Workflow: scripts and projects. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E3; HW3.
+Quiz 3; HW2.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

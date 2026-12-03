@@ -4,10 +4,20 @@ title: "Resources"
 
 ## Software and data
 
-- [SAS OnDemand for Academics](https://www.sas.com/en_us/software/on-demand-for-academics.html)
+- [R](https://cran.r-project.org/) — install first.
+- [RStudio Desktop](https://posit.co/download/rstudio-desktop/) — supported teaching environment.
 - [NHANES](https://www.cdc.gov/nchs/nhanes/about/)
 - [SUNY online learning support](https://online.suny.edu/help/)
 
-## Textbook
+## Free textbooks and course references
 
-Delwiche and Slaughter (2019). *The Little SAS Book: A Primer*, sixth edition. SAS Institute.
+- [R for Data Science (2e)](https://r4ds.hadley.nz/) — primary reference.
+- [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) — programming fundamentals.
+
+## Package documentation
+
+- [tidyverse](https://www.tidyverse.org/), [here](https://here.r-lib.org/), [haven](https://haven.tidyverse.org/)
+- [broom](https://broom.tidymodels.org/), [gtsummary](https://www.danieldsjoberg.com/gtsummary/), [survey](https://cran.r-project.org/package=survey)
+- [Quarto](https://quarto.org/) — optional reporting tool.
+
+Install packages as introduced in the modules. Git and GitHub are optional enrichment, not prerequisites.

@@ -1,12 +1,12 @@
 ---
-title: "Homework 8: Basic statistical analysis"
+title: "Homework 8: Working with Regression Models"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 12 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Apply selected tests, correlation and introductory regression; interpret estimates and uncertainty.
+Fit and interpret lm and glm models; extract estimates and confidence intervals with broom; introduce NHANES survey design and use a provided weighted-analysis template for the project.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Apply selected tests, correlation and introductory regression; interpret estimat
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

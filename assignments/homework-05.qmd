@@ -1,12 +1,12 @@
 ---
-title: "Homework 5: Reshape and export data"
+title: "Homework 5: Working with Text, Factors, and Dates"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 06 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Convert between long and wide formats; use PROC TRANSPOSE and export procedures.
+Clean strings, recode factors, set reference levels and parse dates using stringr, forcats and lubridate.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Convert between long and wide formats; use PROC TRANSPOSE and export procedures.
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

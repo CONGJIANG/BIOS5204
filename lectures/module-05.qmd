@@ -1,24 +1,24 @@
 ---
-title: "Module 05: Reshape and export data"
+title: "Module 05: Data Cleaning and Validation"
 ---
 
 ## Learning objectives
 
-Convert between long and wide formats; use PROC TRANSPOSE and export procedures.
+Identify missing and implausible values, duplicates and inconsistent coding; validate and document cleaning decisions.
 
 ## Resources
 
-Chapter 10.
+R4DS: Missing values; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E5; HW5.
+Quiz 5; HW4.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

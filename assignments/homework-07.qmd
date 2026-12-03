@@ -1,12 +1,12 @@
 ---
-title: "Homework 7: Descriptive statistics and tables"
+title: "Homework 7: Descriptive Statistics and Summary Tables"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 10 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary procedures; construct tables.
+Summarize continuous and categorical variables; create grouped summaries and Table 1 using gtsummary; define a project question and preliminary codebook.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Summarize continuous and categorical variables; use PROC MEANS, FREQ and summary
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

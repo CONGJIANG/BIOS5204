@@ -1,12 +1,12 @@
 ---
-title: "Homework 1: Introduction to SAS"
+title: "Homework 1: R Programming Fundamentals"
 ---
 
-**Weight:** 6.25% · **Due:** TBD
+**Weight:** 6.25% · **Due:** Module 02 (exact deadline in Brightspace)
 
 ## Skills assessed
 
-Set up SAS Studio; understand DATA and PROC steps; run a program and inspect its log.
+Use vectors, data types, lists, data frames, indexing, logical operators and function calls.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Set up SAS Studio; understand DATA and PROC steps; run a program and inspect its
 
 ## Submission
 
-Submit requested SAS code, output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.
+Submit executable R code, requested output and written answers through Brightspace. See the [syllabus](../syllabus.qmd) for course policies.

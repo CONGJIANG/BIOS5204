@@ -1,24 +1,24 @@
 ---
-title: "Module 02: Import and inspect data"
+title: "Module 02: R Programming Fundamentals"
 ---
 
 ## Learning objectives
 
-Import CSV, Excel and SAS-compatible files; inspect metadata, types, formats and missing values.
+Use vectors, data types, lists, data frames, indexing, logical operators and function calls.
 
 ## Resources
 
-Chapter 2.
+Hands-On Programming with R; instructor notes. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E2; HW2.
+Quiz 2; HW1.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

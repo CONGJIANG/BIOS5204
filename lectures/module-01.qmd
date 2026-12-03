@@ -1,24 +1,24 @@
 ---
-title: "Module 01: Introduction to SAS"
+title: "Module 01: Introduction to R and RStudio"
 ---
 
 ## Learning objectives
 
-Set up SAS Studio; understand DATA and PROC steps; run a program and inspect its log.
+Install R and RStudio; run and save scripts; use objects, packages and help; preview a complete analysis.
 
 ## Resources
 
-Chapter 1.
+R4DS: Workflow: basics. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E1; HW1.
+Quiz 1.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 

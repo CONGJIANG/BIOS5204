@@ -1,24 +1,24 @@
 ---
-title: "Module 10: NHANES: data and question"
+title: "Module 10: Descriptive Statistics and Summary Tables"
 ---
 
 ## Learning objectives
 
-Identify survey components and documentation; import selected files; define a question and codebook.
+Summarize continuous and categorical variables; create grouped summaries and Table 1 using gtsummary; define a project question and preliminary codebook.
 
 ## Resources
 
-CDC NHANES documentation.
+R4DS: Data transformation; gtsummary documentation; CDC NHANES. See [course resources](../resources.qmd).
 
 ## Assessment
 
-E10; milestone 1.
+Quiz 10; HW7; Milestone 1.
 
 ## Lecture notes
 
 *To be developed.*
 
-## SAS demonstration
+## R demonstration
 
 *Code examples to be added.*
 
