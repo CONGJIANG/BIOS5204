@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Final project: Public health data brief – BIOS 5204</title>
+<title>Final project: health data analysis – BIOS 5204</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -140,7 +140,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#required-final-deliverables" id="toc-required-final-deliverables" class="nav-link active" data-scroll-target="#required-final-deliverables">Required final deliverables</a></li>
+  <li><a href="#project-overview" id="toc-project-overview" class="nav-link active" data-scroll-target="#project-overview">Project overview</a></li>
+  <li><a href="#data-and-research-question" id="toc-data-and-research-question" class="nav-link" data-scroll-target="#data-and-research-question">Data and research question</a></li>
+  <li><a href="#project-milestones" id="toc-project-milestones" class="nav-link" data-scroll-target="#project-milestones">Project milestones</a></li>
+  <li><a href="#required-final-deliverables" id="toc-required-final-deliverables" class="nav-link" data-scroll-target="#required-final-deliverables">Required final deliverables</a></li>
   <li><a href="#survey-analysis-and-interpretation" id="toc-survey-analysis-and-interpretation" class="nav-link" data-scroll-target="#survey-analysis-and-interpretation">Survey analysis and interpretation</a></li>
   <li><a href="#proposed-final-submission-rubric-20-course-points" id="toc-proposed-final-submission-rubric-20-course-points" class="nav-link" data-scroll-target="#proposed-final-submission-rubric-20-course-points">Proposed final submission rubric (20 course points)</a></li>
   </ul>
@@ -151,7 +154,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Final project: Public health data brief</h1>
+<h1 class="title">Final project: health data analysis</h1>
 </div>
 
 
@@ -168,7 +171,20 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>NHANES is the proposed primary dataset because it supports realistic data integration, variable coding, descriptive analysis and public health communication. The instructor will designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved question, define the analytic population, and justify their methods.</p>
+<section id="project-overview" class="level2">
+<h2 class="anchored" data-anchor-id="project-overview">Project overview</h2>
+<p>The final project is an individual, applied health data analysis project designed to integrate the skills developed throughout this course.</p>
+<p>Students will use R to import, clean, combine, summarize, visualize, and analyze real-world health data, and communicate their findings in a reproducible and interpretable manner.</p>
+<p>The emphasis is on a sound analytical workflow, appropriate statistical methods, and clear communication rather than methodological complexity or novel scientific findings.</p>
+</section>
+<section id="data-and-research-question" class="level2">
+<h2 class="anchored" data-anchor-id="data-and-research-question">Data and research question</h2>
+<p>The final project will use data from the National Health and Nutrition Examination Survey (<a href="https://www.cdc.gov/nchs/nhanes/">NHANES</a>).</p>
+<p>The instructor will designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved public health research question, define the analytic population, identify relevant variables, and justify their analytical methods.</p>
+<p>Students are expected to combine at least two component data files as part of their analytical workflow.</p>
+</section>
+<section id="project-milestones" class="level2">
+<h2 class="anchored" data-anchor-id="project-milestones">Project milestones</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 27%">
@@ -203,18 +219,45 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: right;">15</td>
 <td style="text-align: right;">20%</td>
 </tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>35%</strong></td>
+</tr>
 </tbody>
 </table>
-<section id="required-final-deliverables" class="level3">
-<h3 class="anchored" data-anchor-id="required-final-deliverables">Required final deliverables</h3>
-<p>A 3–5 page PDF data brief including background, research question, methods, results, tables or figures, limitations, and public health implications; R scripts (or executable Quarto source); cleaned analytic dataset; variable codebook; and a short README describing how to rerun the analysis, including required packages. Code must reproduce the reported results.</p>
+<p>The final project is introduced in Module 01, with project preparation beginning in Module 03. Module 14 is reserved for feedback and revision.</p>
+<p>Exact deadlines and milestone-specific rubrics will be posted in Brightspace.</p>
 </section>
-<section id="survey-analysis-and-interpretation" class="level3">
-<h3 class="anchored" data-anchor-id="survey-analysis-and-interpretation">Survey analysis and interpretation</h3>
-<p>An instructor-provided survey-analysis template will be available by Module 12 and applied before Milestone 3 in Module 13. Detailed survey sampling theory is not required. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.</p>
+<section id="required-final-deliverables" class="level2">
+<h2 class="anchored" data-anchor-id="required-final-deliverables">Required final deliverables</h2>
+<p>Students must submit the following:</p>
+<ol type="1">
+<li><p><strong>Public health data brief (3–5 pages, PDF):</strong> Include background, research question, methods, results, limitations, and public health implications. Include at least one informative table and one informative figure.</p></li>
+<li><p><strong>Reproducible R code:</strong> R scripts or executable Quarto source that reproduce the reported results.</p></li>
+<li><p><strong>Cleaned analytic dataset:</strong> The final dataset used in the analysis.</p></li>
+<li><p><strong>Variable codebook:</strong> Definitions and coding of the variables used in the analysis.</p></li>
+<li><p><strong>README:</strong> Brief instructions for reproducing the analysis, including required packages and the order in which scripts should be run.</p></li>
+<li><p><strong>Learning reflection (150–250 words):</strong> Briefly address the following questions:</p>
+<ul>
+<li>What new programming or data analysis skills did you develop during this project?</li>
+<li>What was the most challenging part of the project, and how did you address it?</li>
+<li>What can you now accomplish independently that you could not do before taking this course?</li>
+<li>How did you verify that your code and statistical results were correct?</li>
+</ul></li>
+</ol>
+<p>The reflection should focus on your learning process and demonstrate your understanding of the analytical decisions made throughout the project. It will be included as an appendix and does not count toward the 3–5 page limit.</p>
+<p>Advanced statistical methods, GitHub, and Quarto are not required.</p>
 </section>
-<section id="proposed-final-submission-rubric-20-course-points" class="level3">
-<h3 class="anchored" data-anchor-id="proposed-final-submission-rubric-20-course-points">Proposed final submission rubric (20 course points)</h3>
+<section id="survey-analysis-and-interpretation" class="level2">
+<h2 class="anchored" data-anchor-id="survey-analysis-and-interpretation">Survey analysis and interpretation</h2>
+<p>An instructor-provided survey-analysis template will be available by Module 12 and applied before Milestone 3 in Module 13.</p>
+<p>Detailed survey sampling theory is not required. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights.</p>
+<p>Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates.</p>
+<p>Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.</p>
+</section>
+<section id="proposed-final-submission-rubric-20-course-points" class="level2">
+<h2 class="anchored" data-anchor-id="proposed-final-submission-rubric-20-course-points">Proposed final submission rubric (20 course points)</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -225,7 +268,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Research question and appropriate methods</td>
-<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
 </tr>
 <tr class="even">
 <td>Data management and reproducible R code</td>
@@ -237,15 +280,22 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Tables, figures and communication</td>
-<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
 </tr>
 <tr class="odd">
 <td>Limitations and documentation</td>
 <td style="text-align: right;">2</td>
 </tr>
+<tr class="even">
+<td>Learning reflection</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>20</strong></td>
+</tr>
 </tbody>
 </table>
-<p>The project is introduced in Module 03. Module 14 is reserved for feedback and revision; exact deadlines and milestone-specific rubrics will be posted in Brightspace.</p>
 <p>See the <a href="../syllabus.html">course syllabus</a> for policies and grading.</p>
 
 

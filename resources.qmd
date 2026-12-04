@@ -14,8 +14,6 @@ title: "Resources"
 - [R for Data Science (2e)](https://r4ds.hadley.nz/) — primary reference.
 - [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) — programming fundamentals.
 
-- [Harvard ID529](https://id529.github.io/) — supplementary course reference; selected materials only.
-
 ## Package documentation
 
 - [tidyverse](https://www.tidyverse.org/), [here](https://here.r-lib.org/), [haven](https://haven.tidyverse.org/)
@@ -23,3 +21,52 @@ title: "Resources"
 - [Quarto](https://quarto.org/) — optional reporting tool.
 
 Install only packages required by the core exercises as introduced. Other packages and advanced documentation are optional. Git and GitHub are optional enrichment, not prerequisites.
+
+
+## Public health and open data resources
+
+The following resources provide publicly available datasets for practicing R programming, data management, visualization, and statistical analysis in public health and related fields.
+
+These resources are provided for independent exploration and future research. The final project will use the instructor-designated NHANES dataset.
+
+### Public health and epidemiologic data
+
+| Resource | Description |
+|---|---|
+| [National Health and Nutrition Examination Survey (NHANES)](https://www.cdc.gov/nchs/nhanes/) | Health, nutrition, demographic, examination, and laboratory data. |
+| [Johns Hopkins Open Case Studies](https://americanhealth.jhu.edu/open-case-studies) | Public health case studies with data and reproducible analytical workflows. |
+| [CDC WONDER](https://wonder.cdc.gov/) | Mortality, disease surveillance, and population health statistics. |
+| [CDC AtlasPlus](https://www.cdc.gov/nchhstp/Atlas/) | Surveillance data on HIV, viral hepatitis, sexually transmitted infections, and tuberculosis. |
+| [CDC Social Vulnerability Index (SVI)](https://www.atsdr.cdc.gov/placeandhealth/svi/index.html) | Community-level social vulnerability and related indicators. |
+| [CDC Data and Statistics](https://www.cdc.gov/datastatistics/index.html) | Public health data and statistical resources from the CDC. |
+| [Behavioral Risk Factor Surveillance System (BRFSS)](https://www.cdc.gov/brfss/) | Health-related behaviors, chronic conditions, and preventive health practices. |
+| [National Health Interview Survey (NHIS)](https://www.cdc.gov/nchs/nhis/) | Health status, healthcare access, and health insurance data. |
+| [National Longitudinal Survey of Youth 1979 (NLSY79)](https://www.nlsinfo.org/content/cohorts/nlsy79) | Longitudinal demographic, socioeconomic, employment, and health-related data. |
+| [WHO Global Health Observatory](https://www.who.int/data/gho) | Global health indicators and international health statistics. |
+
+### Government and community data portals
+
+| Resource | Description |
+|---|---|
+| [Data.gov](https://data.gov/) | Open datasets from the U.S. government. |
+| [NYC Open Data](https://opendata.cityofnewyork.us/) | New York City data on health, housing, transportation, environment, and communities. |
+| [Chicago Data Portal](https://data.cityofchicago.org/) | Municipal and community-level datasets from the City of Chicago. |
+| [King County Open Data](https://data.kingcounty.gov/) | Local government and community datasets from King County, Washington. |
+
+### Data repositories and discovery tools
+
+| Resource | Description |
+|---|---|
+| [Harvard Dataverse](https://dataverse.harvard.edu/) | Research datasets and associated documentation across academic disciplines. |
+| [Google Dataset Search](https://datasetsearch.research.google.com/) | A search engine for discovering datasets across online repositories. |
+| [Kaggle](https://www.kaggle.com/) | Datasets and examples for data analysis and machine learning. An account may be required. |
+| [The New York Times GitHub](https://github.com/nytimes/) | Public datasets and code associated with data journalism. Search for repositories containing `-data`. |
+| [TidyTuesday](https://github.com/rfordatascience/tidytuesday) | Weekly datasets for practicing data manipulation and visualization in R. |
+
+::: {.callout-note}
+## Using public datasets
+
+Before analyzing a dataset, review its documentation, variable definitions, data collection methods, limitations, and terms of use. Some datasets may require registration or additional permissions.
+
+For survey data, consider the sampling design and appropriate survey weights when interpreting population-level estimates.
+:::

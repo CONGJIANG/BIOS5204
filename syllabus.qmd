@@ -102,7 +102,7 @@ All quizzes must be completed independently through Brightspace by the posted de
 
 ### Final project (35%)
 
-Students will independently develop a CDC-style public health data brief using a designated NHANES cycle and instructor-approved topic. Three staged submissions provide opportunities for feedback before the final report. See the project requirements below. The project is introduced in Module 03, with progressive preparation before the first milestone.
+Students will independently develop a CDC-style public health data brief using a designated NHANES cycle and instructor-approved topic, integrating the R programming, data management, statistical analysis, and communication skills developed throughout the course. Three staged submissions provide opportunities for feedback before the final report. See the project requirements below. The project is introduced in Module 01, with project preparation beginning in Module 03.
 
 ### Grading scale
 Letter grades will be assigned according to this table:
@@ -123,7 +123,9 @@ Approximately 135 hours across the semester: 37.5 hours of instructional activit
 
 ## Final project: Public health data brief
 
-NHANES is the proposed primary dataset because it supports realistic data integration, variable coding, descriptive analysis and public health communication. The instructor will provide an introductory survey-analysis template and designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved question, define the analytic population, and justify their methods.
+The final project is an individual, applied public health data analysis project. The emphasis is on a sound analytical workflow, appropriate statistical methods, reproducibility, and clear communication rather than methodological complexity or novel scientific findings.
+
+The final project will use data from the National Health and Nutrition Examination Survey ([NHANES](https://www.cdc.gov/nchs/nhanes/)). The instructor will designate one survey cycle and provide a manageable set of component files and documentation. Students will select an approved public health research question, define the analytic population, identify relevant variables, and justify their analytical methods. Students are expected to combine at least two component data files.
 
 | Milestone | Due module | Weight |
 |---|---:|---:|
@@ -131,26 +133,42 @@ NHANES is the proposed primary dataset because it supports realistic data integr
 | 2. Cleaned analytic dataset, exclusions and updated codebook | 09 | 5% |
 | 3. Preliminary analysis, tables, figures and interpretation | 13 | 5% |
 | Final data brief and reproducibility package | 15 | 20% |
+| **Total** | | **35%** |
 
 ### Required final deliverables
 
-A 3–5 page PDF data brief including background, research question, methods, results, tables or figures, limitations, and public health implications; R scripts (or executable Quarto source); cleaned analytic dataset; variable codebook; and a short README describing how to rerun the analysis, including required packages. Code must reproduce the reported results.
+Students must submit the following:
+
+1. **Public health data brief (3–5 pages, PDF):** Background, research question, methods, results, limitations, and public health implications. Include at least one informative table and one informative figure.
+2. **Reproducible R code:** R scripts or executable Quarto source that reproduce the reported results.
+3. **Cleaned analytic dataset:** The final dataset used in the analysis.
+4. **Variable codebook:** Definitions and coding of the variables used in the analysis.
+5. **README:** Brief instructions for reproducing the analysis, including required packages and the order in which scripts should be run.
+6. **Learning reflection (150–200 words):** Describe the skills developed, challenges encountered and addressed, and steps taken to verify the code and statistical results.
+
+The reflection should focus on your learning process and demonstrate your understanding of the analytical decisions made throughout the project. It may be included as an appendix and does not count toward the 3–5 page limit.
+
+Advanced statistical methods, GitHub, and Quarto are not required.
 
 ### Survey analysis and interpretation
 
-Students will use an instructor-provided template (available by Module 12) for survey-weighted analysis where appropriate; detailed survey sampling theory is not required. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
+An instructor-provided survey-analysis template will be available by Module 12 and applied where appropriate before Milestone 3 in Module 13. Detailed survey sampling theory is not required. Population-level estimates must use appropriate survey methods in R and cycle/component-specific weights. Unweighted analyses may be used for programming practice or explicitly labeled sample descriptions, not as nationally representative estimates. Topics requiring methods beyond the course scope will be simplified in consultation with the instructor.
 
 ### Final submission rubric (20 course points)
 
 | Criterion | Points |
 |---|---:|
-| Research question and appropriate methods | 4 |
+| Research question and appropriate methods | 3 |
 | Data management and reproducible R code | 5 |
 | Statistical accuracy and interpretation | 5 |
-| Tables, figures and communication | 4 |
+| Tables, figures and communication | 3 |
 | Limitations and documentation | 2 |
+| Learning reflection | 2 |
+| **Total** | **20** |
 
-The project is introduced in Module 03. Module 14 is reserved for feedback and revision; exact deadlines and milestone-specific rubrics will be posted in Brightspace.
+The project is introduced in Module 01, with project preparation beginning in Module 03. Module 14 is reserved for feedback and revision; exact deadlines and milestone-specific rubrics will be posted in Brightspace.
+
+See the [final project page](project/index.qmd) for project details.
 
 ## Course policies and expectations
 
@@ -244,7 +262,7 @@ The course schedule is subject to change. Any changes will be communicated throu
 
 ### 01 Introduction to R and RStudio
 
-Run and save an R script; create objects; load a package and use help.
+Run and save an R script; create objects; load a package and use help. Review the final project goals, deliverables, and milestones.
 
 Resources: R4DS: Workflow basics. \| Assessment: Quiz 1.
 
@@ -330,7 +348,7 @@ Resources: CDC NHANES tutorials; instructor template. \| Assessment: Quiz 14.
 
 ### 15 Reporting and Communication
 
-Rerun the analysis from a clean session; check tables and figures; explain findings and limitations; finalize the data brief.
+Rerun the analysis from a clean session; check tables and figures; explain findings and limitations; finalize the data brief and learning reflection.
 
 Resources: Project rubric; instructor notes. \| Assessment: Quiz 15; Final project.
 
